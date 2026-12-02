@@ -46,14 +46,14 @@ export function CategoryShowcaseSection({
               className="m-0 max-w-[18ch] text-[length:var(--text-section)] leading-[1.06] font-normal text-[var(--color-forest-deep)]"
             >
               {isEs
-                ? "Cuatro categorías en los polos especialistas de la India"
-                : "Four categories across India's specialist hubs"}
+                ? "Cuatro categorías con productores especialistas en toda la India"
+                : "Four categories with specialist makers across India"}
             </h2>
           </div>
           <div className="lg:col-span-6 lg:justify-self-end">
             <p className="m-0 max-w-[44ch] text-[length:var(--text-md)] leading-[1.64] text-[var(--color-ink-2)]">
               {isEs
-                ? "Cada colección se plantea a medida. Explora las piezas que trabajamos en piel, ropa, complementos textiles y hogar."
+                ? "Cada colección se plantea a medida. Explora las piezas que trabajamos en piel, prendas y artículos de moda, complementos textiles y hogar."
                 : "Every collection is scoped individually. Explore the silhouettes we make across leather, clothing, textile accessories, and home textiles."}
             </p>
           </div>
@@ -88,7 +88,7 @@ export function CategoryShowcaseSection({
                   </div>
                   <div className="grid gap-0.5">
                     <dt className="font-semibold text-[var(--color-forest-deep)]">
-                      {isEs ? "Polos artesanos" : "Craft hubs"}
+                      {isEs ? "Productores artesanos" : "Artisan producers"}
                     </dt>
                     <dd className="m-0 max-w-[40ch] text-[var(--color-muted)]">
                       {category.tableRegions[language]}
@@ -96,7 +96,7 @@ export function CategoryShowcaseSection({
                   </div>
                   <div className="grid gap-0.5">
                     <dt className="font-semibold text-[var(--color-forest-deep)]">
-                      {isEs ? "Verificación" : "Verification"}
+                      {isEs ? "Validación" : "Validation"}
                     </dt>
                     <dd className="m-0 max-w-[40ch] text-[var(--color-muted)]">
                       {category.tableVerification[language]}

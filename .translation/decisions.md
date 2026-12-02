@@ -109,3 +109,40 @@
 - Context: Global design-taste rule #1 and sitewide bilingual SEO alignment on 2026-11-27.
 - Locale: en-GB, es-ES
 - Status: approved
+
+## 2026-11-28
+
+- Decision: Rename Spanish Category 2 from `Ropa y prendas` to **`Prendas y artículos de moda`** across global navigation (`SiteMenu`), Home capabilities and enquiry chips, `/manufacturing`, `/product-brief`, `/terms`, and `public/llms.txt`; update handbag style order to **`Bolsos actuales estilo hobo`**, clothing maker phrasing to **`blusas y monos, confeccionados por colectivos familiares y artesanas`**, and home-decor placemats to **`manteles individuales`** (never bare `individuales`).
+- Context: Alma's 2026-11-28 live EN/ES homepage review comments (Images 0, 3, 4, 5, 6).
+- Locale: es-ES, en-GB
+- Status: approved
+
+- Decision: Apply intentional feminine/masculine Spanish voice where it reflects real people (**`escuchas a tus clientas lo que de verdad les gusta`** in the boutique shopper scene, **`artesanas`** for women artisan collectives), replace stiff **`cara a cara`** with **`llamada personal con Alma`**, emphasize joint partnership (**`junto con Shirish`**), and adopt Alma's idiomatic Peninsular verbs and phrasing (**`Así damos cada paso`**, **`Gestionamos`**, **`una marroquinería trabaja de forma muy distinta a un productor de tejidos de algodón`**, **`en caso de necesitar tomar una decisión`**, **`etiquetado conforme al reglamento europeo para presentar en aduanas, así como el embalaje protector`**).
+- Context: Alma's 2026-11-28 live EN/ES homepage review comments (Images 1, 2, 11, 12, 13, 14, 15, 16).
+- Locale: es-ES, en-GB
+- Status: approved
+
+- Decision: Enforce commercial discretion and cross-category balance in public proof and process blocks: omit exact carton/design counts (`11 cartons`, `8 designs`, `4 models`), omit Client cities (`Donostia`), avoid mapping which specific Indian state supplies which raw material or stitching step (mention specialist Indian regions such as Kolkata/Calcuta, Uttar Pradesh, and Maharashtra while signalling KarmaRise works across India and is not limited to just three states), and mix concrete examples across clothing, leather goods, textile accessories, and home textiles rather than focusing solely on leather.
+- Context: Alma's 2026-11-28 live EN/ES homepage review comments (Images 7, 10, 22, 23).
+- Locale: en-GB, es-ES
+- Status: approved
+
+- Decision: Lighten legal and trust wording in public marketing copy and FAQs: replace heavy `bajo ley india` / `written Indian contract` with **`contratos formales`** / **`written contract`**, distinguish **`prueba física de color`** from **`la muestra terminada`** so `muestra` is never repeated in the same sentence, frame NDA warmly around client protection (**`Para una mayor protección de la confidencialidad, ponemos a tu disposición un acuerdo NDA y contratos formales`**), and use active ethical vetting copy (**`¿Os encargáis de comprobar prácticas éticas y del envío a Europa?`** and **`bajo una perspectiva de tolerancia cero ante la explotación`**).
+- Context: Alma's 2026-11-28 live EN/ES homepage review comments (Images 8, 17, 18, 19, 20, 21, 24).
+- Locale: es-ES, en-GB
+- Status: approved
+
+- Decision: Remove `"plastic"` / `"de plástico"` from all YKK zipper descriptions sitewide and write **`high-quality Japanese YKK zippers`** / **`cremalleras japonesas YKK de alta calidad`** (supersedes the 2026-11-23 plastic-zipper spec).
+- Context: Alma's 2026-11-28 live `/es/manufacturing` review (Image 15: "YKK zippers are metal, either way, just don't mention plastic").
+- Locale: en-GB, es-ES
+- Status: approved
+
+- Decision: Retire `polos artesanos` / `polos especialistas` in Spanish across `/manufacturing` and documentation: replace with **`Productores artesanos`** (`Artisan producers`), **`en todo el territorio indio`**, **`qué lugar en la India`**, **`productores especialistas en lugares tales como...`**, and directional north/east/west/south India phrasing while keeping core operations and supervision explicitly anchored in **Maharashtra**. Replace category-table `Verificación` with **`Validación`** (`Validation`).
+- Context: Alma's 2026-11-28 live `/es/manufacturing` review (Images 4, 5, 6, 7, 16, 23, 24, 25, 29, 30, 31, 32, 33, 34).
+- Locale: es-ES, en-GB
+- Status: approved
+
+- Decision: Standardize Alma's `/manufacturing` Peninsular Spanish phrasing and contemporary European styling direction: **`Estudiamos el uso que tu clienta le da a la pieza`**, **`tras la llamada`**, **`Etiquetado europeo, empaquetado y aduanas desde el primer día`** (with Alma's full compliance explanation), **`Así es como...`** (over `Lee cómo...`), **`bolsos de viaje`** (over `bolsas de viaje`), **`hechos en`** (over `hechos con` for facilities), **`muestra física para que la valores en tu mano y revises el largo de la bandolera`**, **`denim natural y lavado`** (over `denim crudo`), **`adaptación en maniquí`** (over `ajuste en maniquí`), **`pequeñas empresas familiares ... y colectivos de artesanas en todo el territorio indio`**, **`telares indios especializados, acolchados, bordados y confección textil`**, **`color con luz natural`** (over `a luz natural`), and **`control de remates de las muestras antes del envío`**. Shift `/manufacturing` hero photography from leather-only to an authentic Indian handloom artisan scene, mix all four categories across product-study cards, and align 3D category visuals with contemporary European boutique silhouettes (flat slim leather crossbody, feminine floral cropped denim jacket, oversized embroidered blouse, romantic boho midi dress, modern textured tassel clutch, slouchy brushed-canvas hobo tote).
+- Context: Alma's 2026-11-28 live `/es/manufacturing` review (Images 0–3, 8–14, 17–22, 26–28, 35–36 + 6 uploaded visual references).
+- Locale: es-ES, en-GB
+- Status: approved

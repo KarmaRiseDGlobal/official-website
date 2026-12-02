@@ -26,15 +26,15 @@ export const PRODUCT_OPTIONS: ReadonlyArray<{
     value: "Bags and accessories",
     title: { en: "Leather goods", es: "Bolsos y artículos de piel" },
     hint: {
-      en: "Hobo bags, stylish backpacks, crossbodies, pouches, wallets, travel bags",
-      es: "Bolsos hobo, mochilas urbanas, bandoleras, estuches, carteras y bolsas de viaje",
+      en: "Hobo bags, stylish backpacks, flat crossbodies, pouches, wallets, travel bags",
+      es: "Bolsos estilo hobo, mochilas urbanas, bandoleras, estuches, carteras y bolsos de viaje",
     },
     image: "/images/capabilities/leather-hides.jpg",
     imagePosition: "50% 45%",
   },
   {
     value: "Garments and clothing",
-    title: { en: "Clothing", es: "Ropa y prendas" },
+    title: { en: "Clothing", es: "Prendas y artículos de moda" },
     hint: {
       en: "Cotton and linen midi dresses and skirts, unique denim, blouses, jumpsuits, outerwear",
       es: "Vestidos y faldas midi en algodón y lino, denim, blusas, monos y prendas exteriores",

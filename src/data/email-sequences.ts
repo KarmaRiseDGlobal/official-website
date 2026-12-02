@@ -355,7 +355,7 @@ export const automatedEmailTemplates: readonly AutomatedEmailTemplate[] = [
       beforePhotoParagraphs: [
         "Many readers find us through one leather bag story or one saree photo and assume that is all we do. In reality, our weeks in India cover two closely linked worlds that make each other stronger.",
         "**1. Own-brand Manufacturing Programmes across four categories** for shops and brands in Spain and the rest of Europe:",
-        "- **Leather goods:** contemporary hobo bags, everyday backpacks, small crossbodies, pouches, wallets, belts, and travel bags with thoughtful details like proper strap drop, light cotton linings, and high-quality Japanese plastic YKK zippers.\n- **Clothing in natural and varied fabrics:** cotton and linen midi dresses and skirts, unique denim pieces, blouses, jumpsuits, and outerwear.\n- **Textile accessories:** pashminas, scarves, shawls, thick canvas and linen totes, quilted bags, embroidered clutches, padded headbands, and fabric belts.\n- **Textile home decor:** cushion covers, wall hangings, Kantha-style bedspreads, recycled-cotton flat-weave dhurries, table runners, tablecloths, and placemats.",
+        "- **Leather goods:** contemporary hobo bags, everyday backpacks, flat small crossbodies, pouches, wallets, belts, and travel bags with thoughtful details like proper strap drop, light cotton linings, and high-quality Japanese YKK zippers.\n- **Clothing in natural and varied fabrics:** cotton and linen midi dresses and skirts, unique denim pieces, blouses, jumpsuits, and outerwear.\n- **Textile accessories:** pashminas, scarves, shawls, thick canvas and linen totes, quilted bags, modern clutches, padded headbands, and fabric belts.\n- **Textile home decor:** cushion covers, wall hangings, Kantha-style bedspreads, recycled-cotton flat-weave dhurries, table runners, tablecloths, and placemats.",
       ],
       heroImageAlt:
         "Alma draping a patterned Indian saree on a dressmaker form in our studio in India",
@@ -394,7 +394,7 @@ export const automatedEmailTemplates: readonly AutomatedEmailTemplate[] = [
       beforePhotoParagraphs: [
         "Mucha gente nos descubre por una historia de bolsos de piel o por una foto de un sari y piensa que solo hacemos eso. En realidad, nuestras semanas en la India unen dos mundos que se alimentan uno al otro.",
         "**1. Programas de producción a medida en cuatro categorías** para comercios, tiendas y marcas de España y el resto de Europa:",
-        "- **Bolsos y artículos de piel:** bolsones, mochilas cómodas, bandoleras pequeñas, monederos, neceseres, cinturones y bolsas de viaje, cuidando detalles como la caída del asa, forros claros de algodón y cremalleras japonesas YKK de plástico de alta calidad.\n- **Ropa y prendas de diversos tejidos:** vestidos midi y faldas de algodón o lino, prendas vaqueras con personalidad, blusas, monos y prendas exteriores.\n- **Complementos textiles:** pashminas, pañuelos, chales, bolsas de lona o lino grueso, bolsos acolchados, bolsos de mano bordados, diademas acolchadas y cinturones de tela.\n- **Decoración textil del hogar:** fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa, manteles y manteles individuales.",
+        "- **Bolsos y artículos de piel:** bolsos actuales estilo hobo, mochilas cómodas, bandoleras pequeñas, monederos, neceseres, cinturones y bolsos de viaje, cuidando detalles como la caída del asa, forros claros de algodón y cremalleras japonesas YKK de alta calidad.\n- **Prendas y artículos de moda:** vestidos midi y faldas de algodón o lino, prendas vaqueras con personalidad, blusas, monos y chaquetas.\n- **Complementos textiles:** pashminas, pañuelos, chales, bolsos hobo de loneta y totes de lino, bolsos acolchados, clutches actuales, diademas acolchadas y cinturones de tela.\n- **Decoración textil del hogar:** fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa, manteles y manteles individuales.",
       ],
       heroImageAlt:
         "Alma ajustando un sari indio estampado sobre un maniquí de costura en nuestro estudio en la India",
@@ -764,7 +764,7 @@ export const automatedEmailTemplates: readonly AutomatedEmailTemplate[] = [
         "[AUTO][EN] Re-engagement 02 · Two things we learned lately",
       subject: "Two things we learned on the ground lately",
       previewText:
-        "Why smooth Japanese plastic YKK zippers save winter coats, plus fruit-waste fabrics in AlmaRise D Organic.",
+        "Why smooth Japanese YKK zippers save winter coats, plus fruit-waste fabrics in AlmaRise D Organic.",
       brandTitle: "KarmaRise Stories",
       issueTag: "Field notes · Spain & India",
       heading: "Two things we learned on the ground lately.",
@@ -774,7 +774,7 @@ export const automatedEmailTemplates: readonly AutomatedEmailTemplate[] = [
       greetingPreview: "Hi there,",
       beforePhotoParagraphs: [
         "Between factory visits and studio fittings lately, two small craft details had us smiling and I wanted to pass them straight on to you:",
-        "**1. The zipper switch shoppers thank you for in winter.** Metal zipper teeth look sharp on a shelf, right until someone reaches into a bag and scratches their hand or catches a wool coat. Switching to high-quality Japanese plastic YKK zippers and light cotton linings removes that friction immediately.",
+        "**1. The zipper switch shoppers thank you for in winter.** Rough, sharp zipper teeth look fine on a shelf, right until someone reaches into a bag and scratches their hand or catches a wool coat. Switching to smooth high-quality Japanese YKK zippers and light cotton linings removes that friction immediately.",
       ],
       heroImageAlt:
         "Alma and a garment maker holding an embroidered blue saree in daylight inside our studio in India",
@@ -796,7 +796,7 @@ export const automatedEmailTemplates: readonly AutomatedEmailTemplate[] = [
         "[AUTO][ES] Reactivación 02 · Dos cosas que aprendimos sobre el terreno",
       subject: "Dos cosas que aprendimos sobre el terreno",
       previewText:
-        "Por qué las cremalleras YKK de plástico cuidan los abrigos y lo nuevo en AlmaRise D Organic.",
+        "Por qué las cremalleras japonesas YKK suaves cuidan los abrigos y lo nuevo en AlmaRise D Organic.",
       brandTitle: "Historias de KarmaRise",
       issueTag: "Notas de campo · España e India",
       heading: "Dos cosas que aprendimos sobre el terreno.",
@@ -806,7 +806,7 @@ export const automatedEmailTemplates: readonly AutomatedEmailTemplate[] = [
       greetingPreview: "Hola,",
       beforePhotoParagraphs: [
         "Entre visitas a fábricas y pruebas en el estudio últimamente hay dos detalles muy concretos que nos tienen ilusionados y quería compartirlos contigo:",
-        "**1. El cambio de cremallera que tus clientas agradecen en invierno.** Los dientes metálicos lucen mucho en el escaparate hasta que alguien mete la mano y se araña o le roza el abrigo de lana. Apostar por cremalleras japonesas YKK de plástico de alta calidad y forros claros de algodón quita ese roce al instante.",
+        "**1. El cambio de cremallera que tus clientas agradecen en invierno.** Los dientes ásperos lucen bien en el escaparate hasta que alguien mete la mano y se araña o le roza el abrigo de lana. Apostar por cremalleras japonesas YKK de alta calidad y forros claros de algodón quita ese roce al instante.",
       ],
       heroImageAlt:
         "Alma y una confeccionista sujetando un sari azul bordado con luz natural en nuestro estudio en la India",

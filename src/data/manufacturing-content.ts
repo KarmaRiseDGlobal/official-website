@@ -104,20 +104,20 @@ export const MANUFACTURING_PRODUCT_STUDY_PILLARS: readonly ProductStudyPillar[] 
         es: "Estudio ergonómico y comercial del diseño",
       },
       body: {
-        en: "We check strap drop, bag weight, pocket placement, hardware, and garment drape for European shoppers. From a four-line sketch, we refine silhouette, fit high-quality Japanese plastic YKK zippers that spare hands and coats, and pair light cotton linings so keys stay easy to find.",
-        es: "Revisamos la caída del asa, el peso, los bolsillos, los herrajes y la caída de cada prenda pensando en quien la lleva a diario. Desde un boceto de cuatro líneas afinamos el corte, montamos cremalleras japonesas YKK de plástico de alta calidad y elegimos forros claros de algodón.",
+        en: "We check garment drape and movement, bag strap length and weight, fabric weave weight, and daily finishes for European shoppers. From a four-line sketch, we refine patterns, fit high-quality Japanese YKK zippers, and choose light cotton linings and natural textiles built for real wear.",
+        es: "Revisamos la caída y el movimiento de cada prenda, el largo de la bandolera y el peso de cada bolso, el gramaje de cada textil y los acabados pensando en quien los usa a diario. Desde un boceto de cuatro líneas afinamos el patrón, montamos cremalleras japonesas YKK de alta calidad y elegimos forros claros de algodón y tejidos agradables al tacto.",
       },
     },
     {
       id: "material-and-cluster-feasibility",
       number: "02",
       title: {
-        en: "Material and regional feasibility across India",
-        es: "Materiales y viabilidad por polos artesanos",
+        en: "Materials and feasibility across India",
+        es: "Materiales y viabilidad en todo el territorio indio",
       },
       body: {
-        en: "Before you spend on prototypes, we verify in person which Indian city holds the hides, fabrics, and machinery your design needs. We coordinate specialist makers across Kolkata, Kanpur, Agra, and Chennai with quality oversight led from Maharashtra.",
-        es: "Antes de invertir en prototipos, comprobamos en persona qué polo artesano de la India reúne la piel, el tejido y la maquinaria que pide tu diseño. Coordinamos especialistas en Calcuta, Kanpur, Agra y Chennai con supervisión desde Maharashtra.",
+        en: "Before you spend on prototypes, we verify in person which part of India holds the hides, fabrics, looms, and machinery your design needs. We coordinate specialist producers across northern, eastern, western, and southern India, including places such as Kolkata, Kanpur, Agra, and Chennai, with core operations led from Maharashtra.",
+        es: "Antes de invertir en prototipos, comprobamos en persona qué lugar en la India reúne la piel, los tejidos y la maquinaria que pide tu diseño. Coordinamos a productores especialistas en lugares tales como Calcuta, Kanpur, Agra y Chennai, del norte al sur del país, con la dirección y supervisión desde Maharashtra.",
       },
     },
     {
@@ -125,11 +125,11 @@ export const MANUFACTURING_PRODUCT_STUDY_PILLARS: readonly ProductStudyPillar[] 
       number: "03",
       title: {
         en: "Written notes and physical colour swatch",
-        es: "Conclusiones por escrito y muestra física de color",
+        es: "Conclusiones por escrito y prueba física de color",
       },
       body: {
-        en: "Alma sends clear meeting notes straight after every call so every detail stays agreed. Because screens distort leather and linen shades, we prepare a physical colour swatch for your approval before dyeing begins.",
-        es: "Alma envía por escrito las conclusiones de la reunión tras cada llamada para que cada detalle quede acordado. Como las pantallas alteran los tonos de piel y lino, preparamos una muestra física de color para tu aprobación antes de teñir.",
+        en: "Alma sends clear meeting notes after the call so every detail stays agreed. Because screens distort leather, linen, and cotton shades, we prepare a physical colour swatch for your approval before dyeing begins.",
+        es: "Alma envía por escrito las conclusiones de la reunión tras la llamada para que cada detalle quede acordado. Como las pantallas alteran los tonos de piel, lino y algodón, preparamos una prueba física de color para tu aprobación antes de teñir.",
       },
     },
     {
@@ -137,11 +137,11 @@ export const MANUFACTURING_PRODUCT_STUDY_PILLARS: readonly ProductStudyPillar[] 
       number: "04",
       title: {
         en: "EU labelling, packaging, and customs from day one",
-        es: "Etiquetado europeo, presentación y aduanas",
+        es: "Etiquetado europeo, empaquetado y aduanas desde el primer día",
       },
       body: {
-        en: "Items entering Spain and the rest of Europe need accurate fibre tags, leather origin markings, and export paperwork. Planning woven brand labels, cotton dust bags, unbleached chemical-free recycled cardboard hangtags, and packing early prevents customs delays.",
-        es: "Las piezas que entran en España y el resto de Europa exigen etiquetas de composición, marcajes de origen y papeles de aduanas. Dejar cerradas desde el inicio tus etiquetas tejidas, bolsas guardapolvo de algodón y etiquetas de cartón reciclado sin blanquear, libre de químicos, evita retrasos.",
+        en: "European regulations require every product coming from outside the EU to be clearly identified with its origin, composition, and provenance. Planning details such as textile labels, cotton dust bags, unbleached recycled cardboard hangtags, and proper packaging well in advance prevents delays at customs clearance.",
+        es: "La normativa europea exige que cualquier producto procedente de un país fuera de la UE esté perfectamente identificado, indicando el origen, composición y procedencia. Planificar detalles tales como las etiquetas textiles, bolsas guardapolvo, etiquetas de cartón reciclado sin blanquear y el correcto empaquetado, con la suficiente antelación, evita retrasos en el despacho de aduanas.",
       },
     },
   ];
@@ -160,32 +160,32 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       es: "Bolsos y artículos de piel",
     },
     showcaseSummary: {
-      en: "Relaxed yet refined hobo bags, everyday backpacks, small crossbodies, makeup pouches, wallets, belts, and travel bags made with Indian tanneries and leather ateliers.",
-      es: "Bolsos hobo actuales, mochilas urbanas, bandoleras pequeñas, estuches, carteras, cinturones y bolsas de viaje hechos con curtidurías y marroquinerías indias.",
+      en: "Contemporary hobo bags, everyday backpacks, flat small crossbodies, makeup pouches, wallets, belts, and travel bags made at Indian tanneries and leather ateliers.",
+      es: "Bolsos actuales estilo hobo, mochilas urbanas, bandoleras pequeñas, estuches, carteras, cinturones y bolsos de viaje hechos en curtidurías y marroquinerías indias.",
     },
     showcaseProof: {
       en: "Physical colour swatch and reviewed sample in hand before cutting starts.",
-      es: "Muestra física de color y muestra para valoración en mano antes de cortar.",
+      es: "Prueba física de color y muestra física para que la valores en tu mano antes de cortar.",
     },
     summary: {
-      en: "Contemporary leather goods that feel relaxed yet polished for European daily wear: hobo bags, stylish everyday backpacks, small crossbodies, wallets, makeup and lipstick pouches, belts, and travel bags crafted across Kolkata, Kanpur, Agra, and Chennai.",
-      es: "Marroquinería actual, informal y cuidada para el día a día en Europa: bolsos hobo, mochilas urbanas, bandoleras pequeñas, carteras, estuches de maquillaje y labial, cinturones y bolsas de viaje hechos en Calcuta, Kanpur, Agra y Chennai.",
+      en: "Contemporary leather goods that feel relaxed yet polished for European daily wear: hobo bags, stylish everyday backpacks, flat small crossbodies, wallets, makeup and lipstick pouches, belts, and travel bags crafted across northern, eastern, western, and southern India.",
+      es: "Marroquinería actual, informal y cuidada para el día a día en Europa: bolsos actuales estilo hobo, mochilas urbanas, bandoleras pequeñas, carteras, estuches de maquillaje y labial, cinturones y bolsos de viaje hechos en distintas regiones de la India.",
     },
     details: {
-      en: "Supple vegetable-tanned hides, brushed antique brass hardware, high-quality Japanese plastic YKK zippers, light cotton linings, and well-balanced strap drop built for effortless everyday use.",
-      es: "Pieles suaves de curtido vegetal, herrajes de latón envejecido, cremalleras japonesas YKK de plástico de alta calidad, forros claros de algodón y caída del asa pensada para el uso diario.",
+      en: "Supple vegetable-tanned hides, brushed antique brass hardware, high-quality Japanese YKK zippers, light cotton linings, and well-balanced strap drop built for effortless everyday use.",
+      es: "Pieles suaves de curtido vegetal, herrajes de latón envejecido, cremalleras japonesas YKK de alta calidad, forros claros de algodón y caída del asa pensada para el uso diario.",
     },
     tableMaterials: {
-      en: "Supple vegetable-tanned hides, light cotton linings, brushed antique brass hardware, high-quality Japanese plastic YKK zippers",
-      es: "Piel suave de curtido vegetal, forros claros de algodón, herrajes de latón envejecido y cremalleras japonesas YKK de plástico de alta calidad",
+      en: "Supple vegetable-tanned hides, light cotton linings, brushed antique brass hardware, high-quality Japanese YKK zippers",
+      es: "Piel suave de curtido vegetal, forros claros de algodón, herrajes de latón envejecido y cremalleras japonesas YKK de alta calidad",
     },
     tableRegions: {
-      en: "Tanneries, leather ateliers, and production units in Kolkata, Kanpur, Agra, and Chennai; quality oversight from Maharashtra",
-      es: "Curtidurías, marroquineros y unidades de producción en Calcuta, Kanpur, Agra y Chennai; supervisión desde Maharashtra",
+      en: "Tanneries, leather ateliers, and production units across northern, eastern, western, and southern India; core operations and oversight from Maharashtra",
+      es: "Curtidurías, marroquineros y unidades de producción en el norte, este, oeste y sur de la India; dirección y supervisión desde Maharashtra",
     },
     tableVerification: {
-      en: "Physical colour swatch approved by you, strap drop and zipper ergonomics check, reviewed physical sample in hand",
-      es: "Muestra física de color aprobada por ti, revisión de caída del asa y cremalleras, muestra para valoración en mano",
+      en: "Physical colour swatch approved by you, plus a physical sample in your hand to assess strap length, zippers, and feel",
+      es: "Prueba física de color aprobada por ti y muestra física para que la valores en tu mano y revises el largo de la bandolera y las cremalleras",
     },
     ctaLabel: {
       en: "Share your leather goods idea",
@@ -205,10 +205,10 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       {
         id: "leather-hobo-bag",
         plane: "front",
-        shortLabel: { en: "Hobo bags", es: "Bolsos hobo" },
+        shortLabel: { en: "Hobo bags", es: "Bolsos estilo hobo" },
         name: {
-          en: "Slouchy leather hobo bags",
-          es: "Bolsos hobo de piel",
+          en: "Contemporary leather hobo bags",
+          es: "Bolsos actuales estilo hobo",
         },
         tooltip: {
           en: "Relaxed everyday crescent drape in supple vegetable-tanned hide.",
@@ -216,7 +216,7 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         },
         description: {
           en: "Soft, informal shoulder bags with sculpted strap drop, light cotton lining, and understated hardware sized for European everyday wear.",
-          es: "Bolsos hobo informales y cuidados con caída del asa cómoda, forro claro de algodón y herrajes discretos para diario.",
+          es: "Bolsos actuales estilo hobo, informales y cuidados, con caída del asa cómoda, forro claro de algodón y herrajes discretos para diario.",
         },
         specs: [
           { en: "Supple pebbled hide", es: "Piel suave graneada" },
@@ -225,7 +225,7 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         image: "/images/categories-3d/leather/hobo-bag.webp",
         imageAlt: {
           en: "Illustrative 3D render of a contemporary slouchy caramel leather hobo bag with wide shoulder strap",
-          es: "Ilustración 3D de un bolso hobo actual de piel caramelo suave con asa ancha al hombro",
+          es: "Ilustración 3D de un bolso actual estilo hobo de piel caramelo suave con asa ancha al hombro",
         },
       },
       {
@@ -241,12 +241,12 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
           es: "Mochilas estilizadas en piel con asa superior y cremalleras YKK suaves.",
         },
         description: {
-          en: "Clean curved profiles that balance daily practicality with quiet polish, fitted with smooth high-quality Japanese plastic YKK zippers.",
-          es: "Siluetas curvas y ligeras que unen comodidad diaria y acabado cuidado con cremalleras japonesas YKK de plástico de alta calidad.",
+          en: "Clean curved profiles that balance daily practicality with quiet polish, fitted with smooth high-quality Japanese YKK zippers.",
+          es: "Siluetas curvas y ligeras que unen comodidad diaria y acabado cuidado con cremalleras japonesas YKK de alta calidad.",
         },
         specs: [
           { en: "Refined dome profile", es: "Perfil urbano limpio" },
-          { en: "Japanese plastic YKK zips", es: "Cremalleras YKK suaves" },
+          { en: "Japanese YKK zippers", es: "Cremalleras japonesas YKK" },
         ],
         image: "/images/categories-3d/leather/everyday-backpack.webp",
         imageAlt: {
@@ -257,27 +257,27 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       {
         id: "small-leather-crossbody",
         plane: "back-left",
-        shortLabel: { en: "Small crossbodies", es: "Bandoleras pequeñas" },
+        shortLabel: { en: "Flat crossbodies", es: "Bandoleras planas" },
         name: {
-          en: "Small crossbody bags",
-          es: "Bandoleras pequeñas de piel",
+          en: "Flat small crossbody bags",
+          es: "Bandoleras pequeñas planas de piel",
         },
         tooltip: {
-          en: "Compact hands-free silhouettes that stay relaxed yet polished.",
-          es: "Formatos compactos manos libres con aire informal y elegante.",
+          en: "Slim flat hands-free crossbodies that stay modern, light, and refined.",
+          es: "Formatos planos y ligeros manos libres con aire actual y cuidado.",
         },
         description: {
-          en: "Compact half-moon and softly structured crossbody shapes sized for phone, keys, and daily essentials without excess weight.",
-          es: "Bandoleras pequeñas de líneas limpias pensadas para llevar móvil, llaves y lo esencial con ligereza.",
+          en: "Slim flat zip-top crossbody bags sized for phone, keys, and daily essentials without bulk or excess weight.",
+          es: "Bandoleras pequeñas de formato plano con cremallera superior pensadas para llevar móvil, llaves y lo esencial con ligereza.",
         },
         specs: [
-          { en: "Lightweight daily size", es: "Tamaño ligero de diario" },
-          { en: "Adjustable slim strap", es: "Correa fina regulable" },
+          { en: "Slim flat profile", es: "Perfil plano y ligero" },
+          { en: "Adjustable slim strap", es: "Bandolera fina regulable" },
         ],
         image: "/images/categories-3d/leather/small-crossbody.webp",
         imageAlt: {
-          en: "Illustrative 3D render of a small contemporary warm taupe half-moon leather crossbody bag",
-          es: "Ilustración 3D de una bandolera pequeña actual de piel topo cálido en forma de media luna",
+          en: "Illustrative 3D render of a slim flat cognac pebbled-leather small crossbody bag with antique brass top zipper and slender strap",
+          es: "Ilustración 3D de una bandolera pequeña plana en piel graneada color coñac con cremallera superior de latón envejecido y correa fina",
         },
       },
       {
@@ -290,11 +290,11 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         },
         tooltip: {
           en: "Makeup and lipstick pouches, slim wallets, belts, and weekend travel bags.",
-          es: "Neceseres de maquillaje, fundas de labial, carteras, cinturones y bolsas de viaje.",
+          es: "Neceseres de maquillaje, fundas de labial, carteras, cinturones y bolsos de viaje.",
         },
         description: {
           en: "Small zip pouches for makeup or lipstick inside an everyday bag, paired with slim card wallets, belts, and coordinated leather travel bags.",
-          es: "Estuches pequeños para maquillaje o labial dentro del bolso diario, junto a carteras finas, cinturones y bolsas de viaje en piel.",
+          es: "Estuches pequeños para maquillaje o labial dentro del bolso diario, junto a carteras finas, cinturones y bolsos de viaje en piel.",
         },
         specs: [
           {
@@ -324,11 +324,11 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
     },
     name: {
       en: "Clothing",
-      es: "Ropa y prendas",
+      es: "Prendas y artículos de moda",
     },
     showcaseSummary: {
-      en: "Cotton and linen midi dresses and skirts, distinctive denim pieces, blouses, jumpsuits, and outerwear made with family-run garment makers and women artisan collectives.",
-      es: "Vestidos y faldas midi en algodón y lino, piezas singulares en denim, blusas, monos y prendas exteriores con confeccionistas familiares y colectivos de artesanas.",
+      en: "Cotton and linen midi dresses and skirts, distinctive denim pieces, blouses, and jumpsuits made by family-run collectives and women artisans.",
+      es: "Vestidos y faldas midi en algodón y lino, piezas singulares en denim, blusas y monos, confeccionados por colectivos familiares y artesanas.",
     },
     showcaseProof: {
       en: "Drape checked on dressmaker forms with sewn-in EU fibre labels.",
@@ -343,16 +343,16 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       es: "Muestras físicas de color, pruebas de caída en maniquí, costuras cuidadas y etiquetas europeas cosidas de composición y cuidado.",
     },
     tableMaterials: {
-      en: "Breathable cotton, slub linen, raw and washed denim, natural horn and mother-of-pearl buttons, sewn-in EU labels",
-      es: "Algodón transpirable, lino natural, denim crudo y lavado, botones naturales y etiquetas europeas cosidas",
+      en: "Breathable cotton, slub linen, natural and washed denim, natural horn and mother-of-pearl buttons, sewn-in EU labels",
+      es: "Algodón transpirable, lino natural, denim natural y lavado, botones naturales y etiquetas europeas cosidas",
     },
     tableRegions: {
-      en: "Vetted family-run garment makers, denim specialists, and women artisan collectives across India; supervision from Maharashtra",
-      es: "Confeccionistas familiares, especialistas en denim y colectivos de artesanas en la India; supervisión desde Maharashtra",
+      en: "Small family-run makers, denim specialists, and women artisan collectives across India; core operations and oversight from Maharashtra",
+      es: "Pequeñas empresas familiares, especialistas en denim y colectivos de artesanas en todo el territorio indio; supervisión desde Maharashtra",
     },
     tableVerification: {
-      en: "Physical fabric and dye swatch approval, dressmaker-form fit review, reviewed garment sample before cutting",
-      es: "Aprobación de muestra física de tejido y color, ajuste en maniquí y muestra física revisada antes de cortar",
+      en: "Physical fabric and dye swatch approval, dressmaker-form adaptation, and reviewed garment sample before cutting",
+      es: "Aprobación de prueba física de tejido y color, adaptación en maniquí y muestra física revisada antes de cortar",
     },
     ctaLabel: {
       en: "Share your clothing idea",
@@ -360,7 +360,7 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
     },
     ctaMicrocopy: {
       en: "Opens your brief in the clothing category. No tech pack needed.",
-      es: "Abre el briefing en la categoría de ropa. Sin ficha técnica previa.",
+      es: "Abre el briefing en la categoría de prendas y artículos de moda. Sin ficha técnica previa.",
     },
     image: "/images/almarise/almarise-saree-design-review.jpeg",
     imagePosition: "52% 28%",
@@ -373,29 +373,29 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         id: "cotton-linen-midi-dress",
         plane: "front",
         shortLabel: {
-          en: "Midi dresses & skirts",
-          es: "Vestidos y faldas midi",
+          en: "Boho midi dresses",
+          es: "Vestidos midi boho",
         },
         name: {
-          en: "Cotton & linen midi dresses and skirts",
-          es: "Vestidos y faldas midi en algodón y lino",
+          en: "Romantic boho cotton & linen midi dresses",
+          es: "Vestidos midi románticos y faldas en algodón y lino",
         },
         tooltip: {
-          en: "Breathable cotton and linen midi dresses and skirts with clean fluid drape.",
-          es: "Vestidos y faldas midi en algodón y lino transpirables con caída fluida.",
+          en: "Romantic bohemian cotton and linen midi dresses and skirts with flowing tiered drape.",
+          es: "Vestidos midi románticos de aire boho y faldas en algodón y lino con caída fluida.",
         },
         description: {
-          en: "Effortless European summer silhouettes in washed cotton and slub linen with clean necklines, deep side pockets, and relaxed movement.",
-          es: "Siluetas actuales en algodón lavado y lino natural con escotes limpios, bolsillos laterales y movimiento ligero.",
+          en: "Romantic boho silhouettes in washed cotton and slub linen with gentle gathers, delicate ladder-lace trim, and tiered summer movement.",
+          es: "Siluetas románticas de aire boho en algodón lavado y lino natural con frunces suaves, finos calados y falda fluida con movimiento.",
         },
         specs: [
           { en: "Cotton & slub linen", es: "Algodón y lino natural" },
-          { en: "Clean summer drape", es: "Caída fresca de verano" },
+          { en: "Romantic tiered drape", es: "Caída romántica y fluida" },
         ],
         image: "/images/categories-3d/clothing/midi-dress.webp",
         imageAlt: {
-          en: "Illustrative 3D render of a contemporary terracotta-clay linen A-line midi dress",
-          es: "Ilustración 3D de un vestido midi actual en lino color terracota",
+          en: "Illustrative 3D render of a romantic terracotta washed cotton-linen boho midi dress with gathered puff sleeves and tiered skirt",
+          es: "Ilustración 3D de un vestido midi romántico de aire boho en algodón y lino color terracota con mangas abullonadas y falda de volantes",
         },
       },
       {
@@ -403,51 +403,54 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         plane: "back-left",
         shortLabel: { en: "Denim & outerwear", es: "Denim y chaquetas" },
         name: {
-          en: "Unique denim pieces & outerwear",
-          es: "Piezas singulares en denim y chaquetas",
+          en: "Feminine denim pieces & outerwear",
+          es: "Piezas femeninas en denim y chaquetas",
         },
         tooltip: {
-          en: "Sculptural denim jackets and distinctive separates with crisp topstitching.",
-          es: "Chaquetas y piezas singulares en denim con pespunte marcado y corte actual.",
+          en: "Stylish feminine cropped denim jackets and separates with distinctive floral or woven detail.",
+          es: "Chaquetas femeninas en denim con corte actual y paneles tejidos o detalles singulares.",
         },
         description: {
-          en: "Characterful raw and washed denim jackets and separates with contrast stitching, curved sleeve geometry, and refined natural buttons.",
-          es: "Prendas exteriores y piezas especiales en denim índigo o lavado con pespunte visto, mangas con forma y botones naturales.",
+          en: "Feminine cropped jackets and distinctive separates in natural and washed denim featuring woven botanical tapestry panels and brushed metal buttons.",
+          es: "Chaquetas femeninas y piezas especiales en denim natural y lavado con paneles florales tejidos, detalles artesanales y botones metálicos.",
         },
         specs: [
-          { en: "Distinctive denim washes", es: "Lavados cuidados en denim" },
-          { en: "Tailored outerwear cuts", es: "Cortes actuales de chaqueta" },
+          { en: "Natural & washed denim", es: "Denim natural y lavado" },
+          { en: "Feminine cropped cuts", es: "Cortes femeninos actuales" },
         ],
         image: "/images/categories-3d/clothing/denim-jacket.webp",
         imageAlt: {
-          en: "Illustrative 3D render of a sculptural indigo cropped denim outerwear jacket with cream topstitching",
-          es: "Ilustración 3D de una chaqueta actual en denim índigo con pespunte crudo",
+          en: "Illustrative 3D render of a feminine cropped light-wash denim jacket with floral botanical tapestry front panels and antique gold buttons",
+          es: "Ilustración 3D de una chaqueta femenina corta en denim lavado claro con paneles frontales de tapiz floral y botones dorados envejecidos",
         },
       },
       {
         id: "cotton-linen-blouse",
         plane: "mid-left",
-        shortLabel: { en: "Blouses", es: "Blusas" },
+        shortLabel: { en: "Oversized blouses", es: "Blusas oversize" },
         name: {
-          en: "Cotton & linen blouses",
-          es: "Blusas de algodón y lino",
+          en: "Oversized cotton & linen blouses",
+          es: "Blusas oversize de algodón y lino",
         },
         tooltip: {
-          en: "Airy cotton and linen blouses with clean collars and soft sleeve volume.",
-          es: "Blusas frescas en algodón y lino con cuellos limpios y volumen suave.",
+          en: "Relaxed oversized cotton and linen blouses with artisanal line embroidery and flared cuffs.",
+          es: "Blusas oversize en algodón y lino con bordado de líneas y puños acampanados.",
         },
         description: {
-          en: "Breathable everyday blouses featuring neat band collars, delicate sleeve tucks, and natural mother-of-pearl buttons.",
-          es: "Blusas ligeras para diario con cuello limpio, mangas con pliegues suaves y botones naturales de nácar.",
+          en: "Contemporary oversized Western-cut blouses in breathable ecru cotton-linen with dropped shoulders, flowing dark contour embroidery, and soft flared cuffs.",
+          es: "Blusas oversize actuales en algodón y lino transpirable con hombros caídos, bordado fluido en hilo oscuro y puños acampanados.",
         },
         specs: [
-          { en: "Airy voile & slub linen", es: "Algodón ligero y lino" },
-          { en: "Mother-of-pearl buttons", es: "Botones de nácar natural" },
+          { en: "Relaxed oversized drape", es: "Corte oversize fluido" },
+          {
+            en: "Artisanal line embroidery",
+            es: "Bordado artesanal de líneas",
+          },
         ],
         image: "/images/categories-3d/clothing/linen-blouse.webp",
         imageAlt: {
-          en: "Illustrative 3D render of a contemporary ivory cotton-linen blouse with softly pleated sleeves",
-          es: "Ilustración 3D de una blusa actual en algodón y lino color crudo con mangas suaves",
+          en: "Illustrative 3D render of a contemporary oversized cream cotton-linen button-down blouse with flowing dark contour line embroidery and flared cuffs",
+          es: "Ilustración 3D de una blusa oversize actual en algodón y lino crudo con bordado fluido en hilo oscuro y puños acampanados",
         },
       },
       {
@@ -491,32 +494,32 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       es: "Complementos textiles",
     },
     showcaseSummary: {
-      en: "Pashminas, scarves, thick canvas and quilted totes, embroidered clutches, toiletry cases, padded headbands, sashes, and fabric sleeves crafted with Indian textile makers.",
-      es: "Pashminas, pañuelos, totes de loneta y bolsos acolchados, clutches bordados, neceseres de viaje, diademas, fajines y fundas textiles hechos con especialistas de la India.",
+      en: "Pashminas, scarves, slouchy canvas hobo bags and quilted totes, modern clutches, toiletry cases, padded headbands, sashes, and fabric sleeves crafted with Indian textile makers.",
+      es: "Pashminas, pañuelos, bolsos hobo de loneta y totes acolchados, clutches actuales, neceseres de viaje, diademas, fajines y fundas textiles hechos con especialistas de la India.",
     },
     showcaseProof: {
       en: "Natural weaves, clean quilting, and embroidery matched to your palette.",
       es: "Tejidos naturales, acolchados limpios y bordados en tu paleta.",
     },
     summary: {
-      en: "Wearable and everyday textile accessories and add-ons made across specialist Indian weaving, quilting, and embroidery units: pashminas, scarves, shawls, thick cotton canvas and linen tote bags, quilted bags, embroidered evening clutches, toiletry bags and travel cases, padded headbands, turban headwraps, hair scrunchies, braided or embroidered fabric belts, kimono or obi sashes, and fabric sleeves for laptops, books, or eyeglasses.",
-      es: "Complementos textiles de uso diario y ocasiones especiales elaborados en unidades indias de telar, acolchado y bordado: pashminas, pañuelos, chales, totes de loneta gruesa y lino, bolsos acolchados, clutches y bolsos de noche bordados, neceseres de viaje, diademas con volumen, turbantes, coleteros, cinturones textiles trenzados o bordados, fajines estilo kimono u obi y fundas para portátil, libros o gafas.",
+      en: "Wearable and everyday textile accessories and add-ons made across specialist Indian weaving, quilting, and embroidery units: pashminas, scarves, shawls, slouchy cotton canvas hobo bags and linen totes, quilted bags, modern textured and embroidered clutches, toiletry bags and travel cases, padded headbands, turban headwraps, hair scrunchies, braided or embroidered fabric belts, kimono or obi sashes, and fabric sleeves for laptops, books, or eyeglasses.",
+      es: "Complementos textiles de uso diario y ocasiones especiales elaborados en telares indios especializados, acolchados, bordados y confección textil: pashminas, pañuelos, chales, bolsos hobo de loneta gruesa y totes de lino, bolsos acolchados, clutches actuales con textura o bordado, neceseres de viaje, diademas con volumen, turbantes, coleteros, cinturones textiles trenzados o bordados, fajines estilo kimono u obi y fundas para portátil, libros o gafas.",
     },
     details: {
-      en: "Thick cotton canvas, linen, fine woven pashminas, soft cotton quilting, refined embroidery, and smooth zippers checked piece by piece before export.",
-      es: "Loneta gruesa de algodón, lino, pashminas finas, acolchados suaves, bordado cuidado y cremalleras revisadas pieza a pieza antes de exportar.",
+      en: "Thick brushed cotton canvas, linen, fine woven pashminas, soft cotton quilting, modern embroidery, and smooth zippers checked piece by piece before export.",
+      es: "Loneta gruesa de algodón, lino, pashminas finas, acolchados suaves, texturas y bordados actuales y cremalleras revisadas pieza a pieza antes de exportar.",
     },
     tableMaterials: {
-      en: "Pashmina weaves, thick cotton canvas, linen, quilted cotton, silk-linen embroidery, braided trims",
-      es: "Pashmina tejida, loneta gruesa de algodón, lino, algodón acolchado, bordado en seda-lino y trenzados",
+      en: "Pashmina weaves, thick brushed cotton canvas, linen, quilted cotton, woven textures and embroidery, braided trims",
+      es: "Pashmina tejida, loneta gruesa de algodón, lino, algodón acolchado, texturas y bordados, y trenzados",
     },
     tableRegions: {
-      en: "Specialist Indian weaving, quilting, embroidery, and textile sewing units; quality oversight from Maharashtra",
-      es: "Unidades indias especializadas en telar, acolchado, bordado y confección textil; supervisión desde Maharashtra",
+      en: "Specialist Indian handlooms, quilting, embroidery, and textile sewing across India; core operations and oversight from Maharashtra",
+      es: "Telares indios especializados, acolchados, bordados y confección textil en todo el territorio indio; supervisión desde Maharashtra",
     },
     tableVerification: {
-      en: "Fabric weight and dye swatch check, embroidery and quilting review on physical samples before production",
-      es: "Control de gramaje y muestra física de color, revisión de bordado y acolchado en muestra antes de producir",
+      en: "Fabric weight and dye swatch check, embroidery and finish review on physical samples before production",
+      es: "Control de gramaje y prueba física de color, revisión de bordado y acabados en la muestra antes de producir",
     },
     ctaLabel: {
       en: "Share your textile accessories idea",
@@ -536,27 +539,30 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       {
         id: "quilted-canvas-tote",
         plane: "front",
-        shortLabel: { en: "Canvas & quilted totes", es: "Totes y acolchados" },
+        shortLabel: {
+          en: "Canvas hobo & totes",
+          es: "Bolsos de loneta y totes",
+        },
         name: {
-          en: "Canvas, linen & quilted tote bags",
-          es: "Totes de loneta, lino y bolsos acolchados",
+          en: "Canvas hobo bags, linen & quilted totes",
+          es: "Bolsos hobo de loneta, lino y totes acolchados",
         },
         tooltip: {
-          en: "Thick cotton canvas, linen totes, and soft quilted bags for daily errands.",
-          es: "Totes en loneta gruesa o lino y bolsos acolchados suaves para diario.",
+          en: "Modern slouchy canvas hobo bags, linen totes, and soft quilted bags for daily wear.",
+          es: "Bolsos hobo actuales en loneta o tejido cepillado, totes de lino y bolsos acolchados para diario.",
         },
         description: {
-          en: "Generous everyday totes in heavy cotton canvas, slub linen, or lightly padded cotton quilting with sturdy flat straps.",
-          es: "Bolsos tote amplios en loneta gruesa de algodón, lino natural o algodón acolchado con asas cómodas.",
+          en: "Modern slouchy hobo totes in brushed heavy cotton canvas, slub linen, or lightly padded cotton quilting with comfortable leather or woven straps.",
+          es: "Bolsos hobo actuales de caída suave en loneta gruesa cepillada, lino natural o algodón acolchado con asas cómodas.",
         },
         specs: [
-          { en: "Thick canvas & linen", es: "Loneta gruesa y lino" },
-          { en: "Soft quilted construction", es: "Acolchado suave" },
+          { en: "Slouchy heavy canvas", es: "Loneta gruesa actual" },
+          { en: "Soft quilted options", es: "Opciones acolchadas suaves" },
         ],
         image: "/images/categories-3d/textile-accessories/quilted-tote.webp",
         imageAlt: {
-          en: "Illustrative 3D render of a contemporary cream quilted cotton-linen everyday tote bag",
-          es: "Ilustración 3D de un tote actual acolchado de algodón y lino en tono crema",
+          en: "Illustrative 3D render of a modern slouchy warm camel brushed-canvas hobo tote bag with dark espresso leather shoulder strap",
+          es: "Ilustración 3D de un bolso hobo actual de caída suave en loneta cepillada tono camel con asa de piel marrón oscura",
         },
       },
       {
@@ -617,19 +623,19 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         plane: "mid-right",
         shortLabel: { en: "Clutches & sleeves", es: "Clutches y fundas" },
         name: {
-          en: "Embroidered clutches & fabric sleeves",
-          es: "Clutches bordados y fundas textiles",
+          en: "Modern clutches & fabric sleeves",
+          es: "Clutches actuales y fundas textiles",
         },
         tooltip: {
-          en: "Evening clutches plus padded fabric sleeves for laptops, books, or glasses.",
-          es: "Clutches bordados de noche y fundas textiles para portátil, libros o gafas.",
+          en: "Modern textured and embroidered zip clutches plus padded fabric sleeves for laptops, books, or glasses.",
+          es: "Clutches actuales con textura o bordado y fundas textiles para portátil, libros o gafas.",
         },
         description: {
-          en: "Sleek embroidered evening clutches alongside protective padded textile sleeves tailored for laptops, notebooks, and eyeglasses.",
-          es: "Clutches y bolsos de noche bordados junto a fundas acolchadas a medida para portátil, libros o gafas.",
+          en: "Contemporary zip clutches with tactile woven textures, embroidery, and statement tassels alongside protective padded textile sleeves tailored for laptops, notebooks, and eyeglasses.",
+          es: "Clutches actuales con cremallera, texturas tejidas, bordado y borlas artesanales junto a fundas acolchadas a medida para portátil, libros o gafas.",
         },
         specs: [
-          { en: "Modern thread embroidery", es: "Bordado actual en hilo" },
+          { en: "Textured weaves & tassels", es: "Texturas tejidas y borlas" },
           {
             en: "Laptop, book & glass sleeves",
             es: "Fundas de portátil, libro y gafas",
@@ -638,8 +644,8 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         image:
           "/images/categories-3d/textile-accessories/embroidered-clutch.webp",
         imageAlt: {
-          en: "Illustrative 3D render of a sleek deep forest-green silk-linen embroidered evening clutch",
-          es: "Ilustración 3D de un clutch de noche en seda-lino verde bosque con bordado botánico",
+          en: "Illustrative 3D render of a modern dark-brown and cocoa textured woven zip clutch with a chunky warm taupe suede tassel",
+          es: "Ilustración 3D de un clutch actual con cremallera en tejido texturizado marrón oscuro y cacao con una borla grande de ante",
         },
       },
     ],
@@ -657,16 +663,16 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       es: "Decoración textil del hogar",
     },
     showcaseSummary: {
-      en: "Cushion covers, wall hangings, Kantha-style bedspreads, recycled-cotton flat-weave dhurries, table runners, tablecloths, and placemats loomed by Indian textile weavers.",
-      es: "Fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa, manteles e individuales de tejedores indios.",
+      en: "Cushion covers, wall hangings, Kantha-style bedspreads, recycled-cotton flat-weave dhurries, table runners, and placemats loomed by Indian textile weavers.",
+      es: "Fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa y manteles individuales de tejedores indios.",
     },
     showcaseProof: {
       en: "Physical weave and dye swatches approved in daylight before production.",
-      es: "Muestras físicas de tejido y color aprobadas a luz natural.",
+      es: "Pruebas físicas de tejido y color aprobadas con luz natural.",
     },
     summary: {
       en: "Own-brand textile home decor produced with audited Indian weaving units and women artisan collectives: cushion covers, wall hangings, Kantha-style bedspreads, flat-weave rugs (dhurries) made from recycled cotton, table runners, tablecloths, and placemats.",
-      es: "Decoración textil del hogar con tu marca producida con unidades textiles y colectivos de artesanas auditados en la India: fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa, manteles e individuales.",
+      es: "Decoración textil del hogar con tu marca producida con unidades textiles y colectivos de artesanas auditados en la India: fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa, mantelería y manteles individuales.",
     },
     details: {
       en: "Recycled cotton yarn, hand-stitched Kantha quilting, breathable slub linen, natural dyes, and sewn-in EU fibre and care labels ready for retail display.",
@@ -677,12 +683,12 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
       es: "Hilo de algodón reciclado, lino natural, algodón estilo Kantha pespunteado a mano y etiquetas europeas cosidas",
     },
     tableRegions: {
-      en: "Specialist Indian handloom, dhurrie-weaving, and home-textile production units and artisan collectives; supervision from Maharashtra",
-      es: "Unidades textiles, tejedores de dhurries y colectivos de artesanas en la India; supervisión desde Maharashtra",
+      en: "Small family-run makers, textile producers, dhurrie weavers, and women artisan collectives across India; core operations and oversight from Maharashtra",
+      es: "Pequeñas empresas familiares, productores textiles, tejedores de dhurries y colectivos de artesanas en todo el territorio indio; supervisión desde Maharashtra",
     },
     tableVerification: {
-      en: "Daylight weave and colour swatch approval, wash shrinkage and stitch check on physical samples before dispatch",
-      es: "Aprobación de tejido y color a luz natural, prueba de lavado y control de remates en muestra antes del envío",
+      en: "Daylight weave and colour swatch approval, wash test, and finish inspection on the samples before dispatch",
+      es: "Aprobación de tejido y color con luz natural, prueba de lavado y control de remates de las muestras antes del envío",
     },
     ctaLabel: {
       en: "Share your textile decor idea",
@@ -789,27 +795,27 @@ export const MANUFACTURING_CATEGORIES: readonly ManufacturingCategory[] = [
         shortLabel: { en: "Table linens", es: "Ropa de mesa" },
         name: {
           en: "Table runners, tablecloths & placemats",
-          es: "Caminos de mesa, manteles e individuales",
+          es: "Caminos de mesa y manteles individuales",
         },
         tooltip: {
           en: "Woven cotton and linen tablecloths, table runners, and matching placemats.",
-          es: "Manteles, caminos de mesa e individuales a juego en lino y algodón.",
+          es: "Manteles, caminos de mesa y manteles individuales a juego en lino y algodón.",
         },
         description: {
           en: "Coordinated natural-fibre dining textiles: slub-linen tablecloths, woven table runners, and textured placemats cut for European tables.",
-          es: "Ropa de mesa coordinada en fibras naturales: manteles de lino, caminos de mesa tejidos e individuales para mesas europeas.",
+          es: "Ropa de mesa coordinada en fibras naturales: manteles de lino, caminos de mesa tejidos y manteles individuales para mesas europeas.",
         },
         specs: [
           {
             en: "Runners, cloths & placemats",
-            es: "Caminos, manteles e individuales",
+            es: "Caminos y manteles individuales",
           },
           { en: "Pre-washed natural drape", es: "Caída natural prelavada" },
         ],
         image: "/images/categories-3d/home-decor/table-linens.webp",
         imageAlt: {
           en: "Illustrative 3D render of a folded sand linen tablecloth, clay-striped table runner, and stacked braided placemats",
-          es: "Ilustración 3D de un mantel de lino arena doblado, camino de mesa con rayas arcilla e individuales trenzados",
+          es: "Ilustración 3D de un mantel de lino arena doblado, camino de mesa con rayas arcilla y manteles individuales trenzados",
         },
       },
     ],
@@ -857,8 +863,8 @@ export const MANUFACTURING_SELECTION_CRITERIA: readonly WorkshopCriterion[] = [
       es: "Puertas abiertas y trato directo",
     },
     body: {
-      en: "We sit beside active stitching lines, check working conditions face to face with the artisans, and walk away from any closed door.",
-      es: "Nos sentamos junto a las líneas activas, comprobamos las condiciones cara a cara con los artesanos y descartamos cualquier puerta cerrada.",
+      en: "We sit beside active stitching lines, check working conditions directly with the artisans, and walk away from any closed door.",
+      es: "Nos sentamos junto a las líneas activas, comprobamos las condiciones en persona con los artesanos y descartamos cualquier puerta cerrada.",
     },
   },
 ];
@@ -938,12 +944,12 @@ export const MANUFACTURING_STAGES: readonly ManufacturingStage[] = [
       es: "Materiales y contratos",
     },
     body: {
-      en: "Once you approve the sample, Shirish locks hides, fabrics, hardware, EU labels, and written Indian supplier contracts before cutting begins.",
-      es: "Cuando apruebas la muestra, Shirish cierra pieles, tejidos, herrajes, etiquetas europeas y contratos bajo ley india antes de cortar.",
+      en: "Once you approve the sample, Shirish locks hides, fabrics, hardware, EU labels, and written supplier contracts before cutting begins.",
+      es: "Cuando apruebas la muestra, Shirish cierra pieles, tejidos, herrajes, etiquetas europeas y contratos por escrito antes de cortar.",
     },
     signOff: {
-      en: "Signed Indian supplier contract and locked materials",
-      es: "Contrato firmado bajo ley india y materiales cerrados",
+      en: "Signed supplier contract and locked materials",
+      es: "Contrato por escrito firmado y materiales cerrados",
     },
     video: "/videos/phases/step-04-materials-contracts.mp4?v=2",
     poster: "/videos/posters/step-04-materials-contracts.jpg?v=2",
@@ -1014,12 +1020,12 @@ export const MANUFACTURING_PRE_PRODUCTION_AGREEMENTS: readonly PreProductionAgre
     {
       id: "contracts-and-ip",
       title: {
-        en: "Indian contracts and mutual NDA",
-        es: "Contratos en la India y NDA",
+        en: "Written contracts and mutual NDA",
+        es: "Contratos por escrito y NDA",
       },
       body: {
-        en: "Mutual NDA and NNN protection are ready from day one, and Bar Council advocate Shirish puts tolerances and dates into Indian supplier contracts.",
-        es: "Tienes acuerdos mutuos NDA y NNN desde el inicio, y Shirish, abogado colegiado en el Bar Council, fija tolerancias y plazos en contratos bajo ley india.",
+        en: "Mutual NDA and NNN protection are ready from day one, and Bar Council advocate Shirish puts tolerances and dates into written supplier contracts.",
+        es: "Tienes acuerdos mutuos NDA y NNN desde el inicio, y Shirish, abogado colegiado en el Bar Council, fija tolerancias y plazos en contratos por escrito.",
       },
     },
     {
@@ -1076,8 +1082,8 @@ export const MANUFACTURING_FAQS: readonly ManufacturingFaqItem[] = [
       es: "¿Cómo se protegen mis diseños y pagos en la India?",
     },
     answer: {
-      en: "During evaluation only Alma and Shirish see your files, with mutual NDA and NNN agreements ready whenever you want them. Before cutting begins, Shirish puts quality tolerances and delivery dates into a written Indian contract, and production never starts without your approved sample in hand.",
-      es: "Durante la valoración solo Alma y Shirish ven tus archivos, con acuerdos mutuos NDA y NNN disponibles cuando quieras. Antes de cortar, Shirish recoge tolerancias y fechas en un contrato bajo ley india, y nunca producimos sin tu muestra aprobada en mano.",
+      en: "During evaluation only Alma and Shirish see your files, with mutual NDA and NNN agreements ready whenever you want them. Before cutting begins, Shirish puts quality tolerances and delivery dates into a written contract, and production never starts without your approved sample in hand.",
+      es: "Durante la valoración solo Alma y Shirish ven tus archivos, con acuerdos mutuos NDA y NNN disponibles cuando quieras. Antes de cortar, Shirish recoge tolerancias y fechas en un contrato por escrito, y nunca producimos sin tu muestra aprobada en mano.",
     },
   },
   {
@@ -1134,7 +1140,7 @@ export const MANUFACTURING_CLOSING_CONVERSATION: ClosingConversationCopy = {
         es: "Escribe a Alma por WhatsApp",
       },
       detail: {
-        en: "No form needed. Ask about materials, craft hubs, or timelines and hear straight back from Alma.",
+        en: "No form needed. Ask about materials, artisan producers, or timelines and hear straight back from Alma.",
         es: "Sin formularios. Consulta materiales, plazos o viabilidad y te responde directamente Alma.",
       },
       external: true,
@@ -1145,15 +1151,15 @@ export const MANUFACTURING_CLOSING_CONVERSATION: ClosingConversationCopy = {
       primary: true,
       eyebrow: {
         en: "Want a feasibility read first",
-        es: "Prefieres valorarlo cara a cara",
+        es: "Prefieres valorarlo primero",
       },
       title: {
         en: "Book a free call with Alma",
         es: "Reserva una llamada gratis con Alma",
       },
       detail: {
-        en: "Free 15-minute video call with zero obligation. Talk through your piece face to face and receive clear meeting notes right after.",
-        es: "Videollamada gratuita de 15 minutos sin compromiso. Habla sobre tu pieza cara a cara y recibe por escrito las conclusiones de la reunión al terminar.",
+        en: "Free 15-minute video call with zero obligation. Talk through your piece directly with Alma and receive clear meeting notes after the call.",
+        es: "Videollamada gratuita de 15 minutos sin compromiso. Habla sobre tu pieza directamente con Alma y recibe por escrito las conclusiones de la reunión tras la llamada.",
       },
     },
     {

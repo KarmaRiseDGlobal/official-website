@@ -89,8 +89,8 @@ export function HomeClient({ lang = "en" }: { lang?: SiteLanguage } = {}) {
                 <div className="ownership-copy" data-choreo="work-copy">
                   <p className="ownership-lead">
                     {isEs
-                      ? "Cada mañana escuchas lo que piden de verdad tus clientes: una piel más suave, un corte fresco de verano o un asa que caiga bien sobre un abrigo."
-                      : "Every morning you hear what your customers actually ask for: a softer hide, a lighter summer cut, a strap that sits right over a coat."}
+                      ? "Cada mañana escuchas a tus clientas lo que de verdad les gusta: una piel más suave, un corte fresco de verano o un asa que caiga bien sobre un abrigo."
+                      : "Every morning you hear what your shoppers truly love: a softer hide, a lighter summer cut, or a strap that sits right over a coat."}
                   </p>
                   <p className="ownership-support">
                     {isEs
@@ -328,8 +328,8 @@ export function HomeClient({ lang = "en" }: { lang?: SiteLanguage } = {}) {
               </h2>
               <p className="max-w-[38ch] text-[length:var(--text-md)] leading-[1.64] text-[var(--color-muted)]">
                 {isEs
-                  ? "Fabricar en la India por primera vez despierta dudas lógicas. Así llevamos cada paso hasta tu puerta."
-                  : "Manufacturing in India for the first time brings fair questions. Here is how we run every step to your door."}
+                  ? "Fabricar en la India por primera vez despierta dudas lógicas. Así damos cada paso hasta tu puerta."
+                  : "Manufacturing in India for the first time brings fair questions. Here is how we take every step to your door."}
               </p>
               <div className="grid gap-1">
                 <Link

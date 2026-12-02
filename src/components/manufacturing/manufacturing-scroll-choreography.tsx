@@ -243,7 +243,7 @@ export function ManufacturingScrollChoreography() {
 
     // 3. #product-study-and-design Jitter-adapted card stacking (measured uniform card height + compensating sticky fan + gentle depth recession)
     media.add(
-      "(min-width: 64rem) and (min-height: 35rem) and (prefers-reduced-motion: no-preference)",
+      "(min-width: 64rem) and (min-height: 32rem) and (prefers-reduced-motion: no-preference)",
       () => {
         const sectionEl = main.querySelector<HTMLElement>(
           "#product-study-and-design",
@@ -274,6 +274,17 @@ export function ManufacturingScrollChoreography() {
           }
         };
 
+        const measureMaxNaturalHeight = () => {
+          let maxH = 0;
+          for (const card of cards) {
+            const h = card.getBoundingClientRect().height;
+            if (h > maxH) {
+              maxH = h;
+            }
+          }
+          return Math.ceil(maxH);
+        };
+
         const syncEqualCardHeight = () => {
           const rootFontSize =
             Number.parseFloat(
@@ -281,30 +292,34 @@ export function ManufacturingScrollChoreography() {
             ) || 16;
 
           delete sectionEl.dataset.studySticky;
+          delete sectionEl.dataset.studyCompact;
           stackRoot.style.removeProperty("--study-card-height");
+          stackRoot.style.removeProperty("--study-stack-top");
+          stackRoot.style.removeProperty("--study-stack-step");
 
-          let maxNaturalHeight = 0;
-          for (const card of cards) {
-            const h = card.getBoundingClientRect().height;
-            if (h > maxNaturalHeight) {
-              maxNaturalHeight = h;
-            }
-          }
-
-          const stackTopPx = Math.min(
-            Math.max(4.25 * rootFontSize, window.innerHeight * 0.08),
-            5.5 * rootFontSize,
+          const stackTopPx = Math.round(
+            Math.min(
+              Math.max(3.25 * rootFontSize, window.innerHeight * 0.065),
+              4.75 * rootFontSize,
+            ),
           );
-          const stepPx = window.innerHeight < 720 ? 18 : 24;
+          const stepPx = window.innerHeight < 760 ? 14 : 20;
           const maxStickyTop = stackTopPx + (cards.length - 1) * stepPx;
           const availableHeight = Math.floor(
-            window.innerHeight - maxStickyTop - 16,
+            window.innerHeight - maxStickyTop - 14,
           );
-          const naturalCeil = Math.ceil(maxNaturalHeight);
 
-          // Disable sticky stacking under text zoom (> 20px root) or when the tallest card
-          // cannot fit completely inside the viewport below the final sticky offset.
+          let naturalCeil = measureMaxNaturalHeight();
+
+          // On shorter laptop viewports, engage a tighter card density before ever falling back.
+          if (rootFontSize <= 20 && naturalCeil > availableHeight) {
+            sectionEl.dataset.studyCompact = "true";
+            naturalCeil = measureMaxNaturalHeight();
+          }
+
+          // Disable sticky stacking under strong text zoom (> 20px root) or if even compact cards cannot fit.
           if (rootFontSize > 20 || naturalCeil > availableHeight) {
+            delete sectionEl.dataset.studyCompact;
             isStickyActive = false;
             resetDeckVisuals();
             return;
@@ -313,10 +328,10 @@ export function ManufacturingScrollChoreography() {
           const preferredHeight = Math.round(
             Math.min(
               Math.max(
-                window.innerHeight * 0.6,
-                window.innerHeight < 720 ? 360 : 448,
+                window.innerHeight * 0.56,
+                window.innerHeight < 760 ? 340 : 420,
               ),
-              580,
+              540,
             ),
           );
           const targetHeight = Math.max(
@@ -326,6 +341,8 @@ export function ManufacturingScrollChoreography() {
 
           isStickyActive = true;
           sectionEl.dataset.studySticky = "true";
+          sectionEl.style.setProperty("--study-stack-top", `${stackTopPx}px`);
+          stackRoot.style.setProperty("--study-stack-top", `${stackTopPx}px`);
           stackRoot.style.setProperty("--study-stack-step", `${stepPx}px`);
           stackRoot.style.setProperty(
             "--study-card-height",
@@ -408,6 +425,10 @@ export function ManufacturingScrollChoreography() {
         return () => {
           stackCtx.revert();
           delete sectionEl.dataset.studySticky;
+          delete sectionEl.dataset.studyCompact;
+          sectionEl.style.removeProperty("--study-stack-top");
+          stackRoot.style.removeProperty("--study-stack-top");
+          stackRoot.style.removeProperty("--study-stack-step");
           stackRoot.style.removeProperty("--study-card-height");
           resetDeckVisuals();
         };

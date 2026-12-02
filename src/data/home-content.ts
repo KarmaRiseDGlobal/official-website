@@ -33,8 +33,8 @@ export const HOME_CAPABILITIES: readonly HomeCapability[] = [
       es: "Bolsos y artículos de piel",
     },
     summary: {
-      en: "Contemporary hobo bags, stylish everyday backpacks, small crossbodies, makeup pouches, wallets, and travel bags in supple vegetable-tanned leather.",
-      es: "Bolsos hobo actuales, mochilas urbanas, bandoleras pequeñas, estuches de maquillaje, carteras y bolsas de viaje en piel suave de curtido vegetal.",
+      en: "Contemporary hobo bags, stylish everyday backpacks, flat small crossbodies, makeup pouches, wallets, and travel bags in supple vegetable-tanned leather.",
+      es: "Bolsos actuales estilo hobo, mochilas urbanas, bandoleras pequeñas, estuches de maquillaje, carteras y bolsos de viaje en piel suave de curtido vegetal.",
     },
     ctaLabel: {
       en: "Start a leather brief",
@@ -51,11 +51,11 @@ export const HOME_CAPABILITIES: readonly HomeCapability[] = [
     querySlug: "garments",
     title: {
       en: "Clothing",
-      es: "Ropa y prendas",
+      es: "Prendas y artículos de moda",
     },
     summary: {
-      en: "Cotton and linen midi dresses and skirts, unique denim pieces, blouses, jumpsuits, and outerwear made with family-run garment makers and artisan collectives.",
-      es: "Vestidos y faldas midi en algodón y lino, piezas singulares en denim, blusas, monos y prendas exteriores con confeccionistas familiares y colectivos de artesanas.",
+      en: "Cotton and linen midi dresses and skirts, unique denim pieces, blouses, and jumpsuits made by family-run collectives and women artisans.",
+      es: "Vestidos y faldas midi en algodón y lino, piezas singulares en denim, blusas y monos, confeccionados por colectivos familiares y artesanas.",
     },
     ctaLabel: {
       en: "Start a clothing brief",
@@ -96,8 +96,8 @@ export const HOME_CAPABILITIES: readonly HomeCapability[] = [
       es: "Decoración textil del hogar",
     },
     summary: {
-      en: "Cushion covers, wall hangings, Kantha-style bedspreads, recycled-cotton flat-weave dhurries, table runners, tablecloths, and placemats.",
-      es: "Fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa, manteles e individuales.",
+      en: "Cushion covers, wall hangings, Kantha-style bedspreads, recycled-cotton flat-weave dhurries, table runners, and placemats.",
+      es: "Fundas de cojín, tapices de pared, colchas estilo Kantha, alfombras dhurrie de algodón reciclado, caminos de mesa y manteles individuales.",
     },
     ctaLabel: {
       en: "Start a home decor brief",
@@ -119,12 +119,12 @@ export const HOME_PROOF_ITEMS: readonly HomeProofItem[] = [
       es: "Oficio regional en toda la India",
     },
     value: {
-      en: "Three Indian states for one Spanish handbag line",
-      es: "Tres estados de la India para una línea española de bolsos",
+      en: "Specialist craft hubs across India",
+      es: "Regiones especialistas en toda la India",
     },
     detail: {
-      en: "We vegetable-tanned hides in Kolkata, stitched the bags in Uttar Pradesh, and checked every piece from Maharashtra. All 11 cartons reached the shop door, and all eight designs (four models in black and tan) went straight into the main window.",
-      es: "Curtimos la piel al vegetal en Calcuta, confeccionamos los bolsos en Uttar Pradesh y revisamos cada pieza desde Maharashtra. Las 11 cajas llegaron a la tienda y las ocho versiones (cuatro modelos en negro y cuero) pasaron directas al escaparate.",
+      en: "We coordinate production across specialist regions of India, including Kolkata, Uttar Pradesh, and Maharashtra among others, matching leather goods, clothing, textile accessories, and home textiles to the right makers and overseeing every order to your door.",
+      es: "Coordinamos la producción en distintas regiones de la India, como Calcuta, Uttar Pradesh y Maharashtra, entre otras, conectando bolsos, prendas, complementos y textiles del hogar con los fabricantes adecuados y supervisando cada pedido hasta la puerta de tu negocio.",
     },
   },
   {
@@ -134,12 +134,12 @@ export const HOME_PROOF_ITEMS: readonly HomeProofItem[] = [
       es: "Cuidado real del producto",
     },
     value: {
-      en: "Small details fixed before production",
+      en: "Small details refined before production",
       es: "Pequeños detalles resueltos a tiempo",
     },
     detail: {
-      en: "We think like the person wearing the piece every day: comfortable straps, smooth closures that spare hands and winter coats, light linings so keys are easy to spot, and hangtags in unbleached recycled cardboard.",
-      es: "Pensamos en quien llevará la pieza cada día: asas cómodas, cierres suaves que no arañan manos ni abrigos, forros claros donde todo se ve y etiquetas de cartón reciclado sin blanquear.",
+      en: "We think like the person using each piece every day: breathable fabrics and comfortable cuts in clothing, practical proportions and clean finishes on bags and accessories, durable weaves in home textiles, and the finishing touch of your own label.",
+      es: "Pensamos en quien disfrutará cada pieza a diario: tejidos frescos y cortes cómodos en las prendas, proporciones prácticas y buenos acabados en bolsos y complementos, tramas resistentes en textil de hogar y el remate final con tu marca.",
     },
   },
   {
@@ -149,12 +149,12 @@ export const HOME_PROOF_ITEMS: readonly HomeProofItem[] = [
       es: "Trato honesto y puertas abiertas",
     },
     value: {
-      en: "Written Indian contracts and open doors",
-      es: "Contratos bajo ley india y puertas abiertas",
+      en: "Written contracts and open doors",
+      es: "Contratos formales y puertas abiertas",
     },
     detail: {
-      en: "Shirish is a registered Bar Council advocate who puts every maker's terms into a written Indian contract. We visit every atelier and family-run factory in person; if a door stays closed, we walk away.",
-      es: "Shirish es abogado colegiado en el Bar Council y recoge los compromisos de cada fabricante por escrito bajo ley india. Visitamos cada fábrica familiar y marroquinería en persona; si nos cierran una puerta, nos marchamos.",
+      en: "Shirish is a registered Bar Council advocate who puts every maker's terms into a written contract. We visit every leather atelier, textile unit, and family-run factory in person; if a door stays closed, we walk away.",
+      es: "Shirish es abogado colegiado en el Bar Council y recoge los compromisos de cada fabricante en un contrato formal. Visitamos en persona cada fábrica familiar, unidad textil y marroquinería; si nos cierran una puerta, nos marchamos.",
     },
   },
 ];
@@ -210,8 +210,8 @@ export const HOME_FAQS: readonly HomeFaqItem[] = [
       es: "¿Tenéis cantidades mínimas fijas o tarifas cerradas?",
     },
     answer: {
-      en: "No. Every project is quoted from your brief because a leather atelier and a cotton weaving house operate at very different scales. We handle first-time boutique capsules as well as repeat retail runs.",
-      es: "No. Cada proyecto se valora según tu idea porque una marroquinería y un tejedor de algodón trabajan a escalas muy distintas. Acompañamos tanto primeras cápsulas de comercio como reposiciones más amplias.",
+      en: "No. Every project is quoted from your brief because a leather atelier works very differently from a cotton fabric producer. We manage first-time boutique capsules as well as repeat retail runs.",
+      es: "No. Cada proyecto se valora según tu idea porque una marroquinería trabaja de forma muy distinta a un productor de tejidos de algodón. Gestionamos tanto primeras cápsulas de comercio como reposiciones más amplias.",
     },
   },
   {
@@ -221,19 +221,19 @@ export const HOME_FAQS: readonly HomeFaqItem[] = [
       es: "¿Cómo puedo fiarme del color y la calidad a tanta distancia?",
     },
     answer: {
-      en: "You approve a real colour swatch and hold the finished physical sample before production begins. Mutual NDA protection is ready whenever you want it, backed by written Indian contracts.",
-      es: "Apruebas una muestra física de color y tienes la muestra terminada en tus manos antes de producir. Dispones de acuerdo mutuo NDA cuando quieras y de contratos escritos bajo ley india.",
+      en: "You approve a physical colour test swatch and hold the finished sample in your hands before production begins. For greater confidentiality protection, we offer a mutual NDA alongside formal written contracts.",
+      es: "Das el visto bueno a una prueba física de color y tienes la muestra terminada en tus manos antes de producir. Para una mayor protección de la confidencialidad, ponemos a tu disposición un acuerdo NDA y contratos formales.",
     },
   },
   {
     id: "ethical-workshops-and-export",
     question: {
-      en: "Do you handle ethical checks and delivery to Europe?",
-      es: "¿Os encargáis de las comprobaciones éticas y del envío a Europa?",
+      en: "Do you verify ethical practices and handle delivery to Europe?",
+      es: "¿Os encargáis de comprobar prácticas éticas y del envío a Europa?",
     },
     answer: {
-      en: "Yes. We visit every factory and artisan collective in person under a strict zero-exploitation standard, and your proposal includes EU labelling and door-to-door delivery across Spain and the rest of Europe.",
-      es: "Sí. Visitamos personalmente cada fábrica y colectivo de artesanas bajo tolerancia cero ante la explotación, y tu propuesta incluye el etiquetado europeo y la entrega hasta tu puerta en España o el resto de Europa.",
+      en: "Yes. We visit every factory and women artisan collective in person from a zero-exploitation perspective, and your proposal includes EU labelling and door-to-door delivery across Spain and the rest of Europe.",
+      es: "Sí. Visitamos personalmente cada fábrica y colectivo de artesanas bajo una perspectiva de tolerancia cero ante la explotación, y tu propuesta incluye el etiquetado europeo y la entrega hasta tu puerta en España o el resto de Europa.",
     },
   },
 ];
@@ -253,18 +253,20 @@ export const HOME_WORKING_PRINCIPLES: readonly HomeWorkingPrinciple[] = [
   {
     id: "talk-to-alma",
     title: {
-      en: "Start with a face-to-face call with Alma",
-      es: "Empieza con una llamada cara a cara con Alma",
+      en: "Start with a personal call with Alma",
+      es: "Empieza con una llamada personal con Alma",
     },
     body: {
-      en: "Talk through your idea without a technical file. Alma sends clear meeting notes right after and takes every detail with Shirish to the makers.",
-      es: "Cuéntanos tu idea sin necesidad de ficha técnica. Alma te envía por escrito las conclusiones de la reunión nada más colgar y traslada cada detalle con Shirish al equipo en la India.",
+      en: "Talk through your idea without a technical file. Alma sends clear meeting notes right after and takes every detail together with Shirish to our team in India.",
+      es: "Cuéntanos tu idea sin necesidad de ficha técnica. Alma te envía por escrito las conclusiones de la reunión nada más colgar y traslada cada detalle junto con Shirish al equipo en la India.",
     },
-    image: "/images/founders/alma-swing-laughing.jpeg",
-    imagePosition: "50% 42%",
+    image: "/images/founders/alma-portrait.jpeg",
+    imagePosition: "68% 42%",
+    imageScale: 1.85,
+    imageOrigin: "89% 46%",
     imageAlt: {
-      en: "Alma laughing warmly on a wooden porch swing in India, ready for a face-to-face call",
-      es: "Alma riendo con cercanía en un columpio de madera en la India, lista para una videollamada cara a cara",
+      en: "Portrait of Alma, co-founder of KarmaRise D Global",
+      es: "Retrato de Alma, cofundadora de KarmaRise D Global",
     },
   },
   {
@@ -274,8 +276,8 @@ export const HOME_WORKING_PRINCIPLES: readonly HomeWorkingPrinciple[] = [
       es: "Aprueba color y textura en tus manos",
     },
     body: {
-      en: "Screens distort shades, so we prepare a real colour swatch alongside hardware and lining before dyeing starts.",
-      es: "Las pantallas distorsionan los tonos, así que preparamos una muestra física de color junto a herrajes y forro antes de teñir.",
+      en: "Screens distort shades, so we prepare physical colour swatches across fabrics, leather, hardware, and finishes before dyeing or stitching starts.",
+      es: "Las pantallas distorsionan los tonos, así que preparamos pruebas físicas de color en tejidos, piel, herrajes y acabados antes de teñir o confeccionar.",
     },
     image: "/images/workshops/cognac-leather-bag-bodies-brass-zippers.jpg",
     imagePosition: "50% 50%",
@@ -291,8 +293,8 @@ export const HOME_WORKING_PRINCIPLES: readonly HomeWorkingPrinciple[] = [
       es: "Aprueba la muestra antes de cortar",
     },
     body: {
-      en: "We inspect the first prototype ourselves in India, rework weak drafts early, and bring you on live video whenever a choice comes up.",
-      es: "Revisamos el primer prototipo en la India, corregimos fallos antes de enviártelo y te llamamos en directo ante cualquier decisión.",
+      en: "We inspect the first prototype ourselves in India, rework weak drafts early, and call you live should a decision need to be made.",
+      es: "Revisamos el primer prototipo en la India, corregimos fallos antes de enviártelo y te llamamos en directo en caso de necesitar tomar una decisión.",
     },
     image: "/images/workshops/shirish-tan-black-leather-bags-inspection.jpeg",
     imagePosition: "50% 24%",
@@ -308,8 +310,8 @@ export const HOME_WORKING_PRINCIPLES: readonly HomeWorkingPrinciple[] = [
       es: "Entregado listo para tu escaparate",
     },
     body: {
-      en: "EU care labels, protective packing, and customs paperwork are planned upfront so cartons arrive ready to unpack and display.",
-      es: "Planificamos desde el inicio el etiquetado europeo, el embalaje protector y las aduanas para que las cajas lleguen listas para exponer.",
+      en: "We plan EU-compliant labelling for customs clearance from the start, along with protective packing so cartons arrive ready to unpack and display.",
+      es: "Planificamos desde el inicio el etiquetado conforme al reglamento europeo para presentar en aduanas, así como el embalaje protector para que las cajas lleguen listas para exponer.",
     },
     image: "/images/workshops/leather-bags-export-cartons.jpeg",
     imageAlt: {
@@ -379,8 +381,8 @@ export const HOME_CLOSING_CONVERSATION = {
         es: "Reserva una llamada gratis con Alma",
       },
       detail: {
-        en: "Free 15-minute video call face to face, with clear meeting notes sent right after.",
-        es: "Videollamada gratuita de 15 minutos cara a cara, con las conclusiones de la reunión por escrito justo después.",
+        en: "Free 15-minute personal video call, with clear meeting notes sent right after.",
+        es: "Videollamada personal gratuita de 15 minutos, con las conclusiones de la reunión por escrito justo después.",
       },
     },
     {

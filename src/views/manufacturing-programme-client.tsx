@@ -70,16 +70,16 @@ export function ManufacturingProgrammePageClient({
               data-slot="manufacturing-hero-banner"
             >
               <Image
-                src="/images/workshops/brown-black-leather-panels-brass-hardware.jpg"
+                src="/images/culture/maharashtra-handloom-zari-border.jpg"
                 alt={
                   isEs
-                    ? "Paneles cortados de piel marrón y negra con anillas de latón envejecido sobre una mesa de producción en la India"
-                    : "Cut brown and black vegetable-tanned leather panels fitted with antique brass D-rings on a production bench in India"
+                    ? "Manos de un artesano en la India tejiendo una cenefa dorada y carmesí en un telar de madera con lanzaderas junto a madejas de hilo natural"
+                    : "Artisan hands in India weaving a gold and crimson patterned cloth border on a wooden handloom with wooden shuttles beside skeins of natural yarn"
                 }
                 fill
                 priority
                 sizes="100vw"
-                className="object-cover object-center"
+                className="object-cover object-[58%_50%]"
               />
             </div>
             <div className="hero-scrim" aria-hidden="true" />
@@ -163,13 +163,13 @@ export function ManufacturingProgrammePageClient({
                   className="m-0 max-w-[20ch] text-[length:var(--text-section)] leading-[1.06] font-normal text-[var(--color-forest-deep)]"
                 >
                   {isEs
-                    ? "Estudiamos cómo usará la pieza tu cliente antes de cortar una sola muestra"
-                    : "We study how your customer uses the piece before a single sample is cut"}
+                    ? "Estudiamos el uso que tu clienta le da a la pieza antes de cortar una sola muestra"
+                    : "We study how your shopper uses each piece before a single sample is cut"}
                 </h2>
               </div>
               <p className="m-0 max-w-[40ch] text-[length:var(--text-md)] leading-[1.64] text-[var(--color-ink-2)] lg:col-span-6 lg:justify-self-end">
                 {isEs
-                  ? "La mayoría de las fábricas copian un boceto sin preguntar. Nosotros nos sentamos contigo antes, afinamos cada detalle práctico y creamos piezas que tus clientes eligen."
+                  ? "La mayoría de las fábricas copian un boceto sin preguntar. Nosotros nos sentamos contigo antes, afinamos cada detalle práctico y creamos piezas que tus clientas eligen."
                   : "Most factories copy a sketch without speaking up. We sit down with you first, refine every practical detail, and build pieces your customers reach for."}
               </p>
             </div>
@@ -199,8 +199,8 @@ export function ManufacturingProgrammePageClient({
                 >
                   <span>
                     {isEs
-                      ? "Lee cómo una primera llamada en España llega a la producción en la India"
-                      : "Read how a first call in Spain reaches production in India"}
+                      ? "Así es como una primera llamada en España llega a la producción en la India"
+                      : "This is how a first call in Spain reaches production in India"}
                   </span>
                   <ArrowIcon />
                 </Link>

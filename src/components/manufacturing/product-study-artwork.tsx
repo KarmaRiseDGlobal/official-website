@@ -147,8 +147,8 @@ export function ProductStudyArtwork({
             <span className="study-card-figure num">4+</span>{" "}
             <span className="study-card-caption">
               {isEs
-                ? "Calcuta · Kanpur · Agra · Chennai, coordinados desde Maharashtra"
-                : "Kolkata · Kanpur · Agra · Chennai, overseen from Maharashtra"}
+                ? "Norte, sur, este y oeste de la India, dirigidos desde Maharashtra"
+                : "North, south, east, and west India, led from Maharashtra"}
             </span>
           </div>
 
@@ -248,7 +248,7 @@ export function ProductStudyArtwork({
             <span className="study-card-figure num">1:1</span>{" "}
             <span className="study-card-caption">
               {isEs
-                ? "Muestra física de color antes de teñir"
+                ? "Prueba física de color antes de teñir"
                 : "Physical colour swatch before dyeing"}
             </span>
           </div>
@@ -345,7 +345,7 @@ export function ProductStudyArtwork({
             <span className="study-card-figure">{isEs ? "UE" : "EU"}</span>{" "}
             <span className="study-card-caption">
               {isEs
-                ? "Etiquetado, presentación y aduanas listos"
+                ? "Etiquetado, empaquetado y aduanas listos"
                 : "Labelling, packaging, and customs ready"}
             </span>
           </div>

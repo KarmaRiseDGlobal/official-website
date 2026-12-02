@@ -171,7 +171,7 @@ Aquella tarde confirmó lo que siempre dice Shirish: cuando te pones un sari sin
     titleEn: "The samples I never show you",
     subjectEn: "The samples I never show you",
     previewTextEn:
-      "Why I inspect every sample first, point out tiny flaws you missed, and swap metal teeth for Japanese plastic YKK zippers.",
+      "Why I inspect every sample first, point out tiny flaws you missed, and choose smooth high-quality Japanese YKK zippers.",
     introEn: `Whenever an Indian production unit finishes a prototype for one of our Clients, I inspect it in my own hands first. If the strap drop pulls awkwardly, the lining drags, or the silhouette feels heavy, our Client never wastes time on it. It goes straight back for rework.
 
 Even when a sample passes our review and the Client loves it on a video call, I still point out every tiny detail they missed.`,
@@ -179,7 +179,7 @@ Even when a sample passes our review and the Client loves it on a video call, I 
 
 Real sample review is rarely about rubber-stamping a drawing. On a recent leather backpack collection for a boutique in Donostia, the starting sketch was literally four rough lines. We reshaped the boxy rectangle into a subtle pyramid so it sits cleanly on a woman's back, added a top grab handle, swapped dark lining for light striped cotton so you can actually find your keys, and fitted antique brass hardware.
 
-**Then came the practical pushback that saves returns six months later.** I urged the owner to use **high-quality Japanese plastic YKK zippers** instead of metal teeth. Metal teeth look sharp on a showroom shelf, right up until a shopper reaches inside and scratches her knuckles, or the back pocket rubs against her wool winter coat all season.
+**Then came the practical pushback that saves returns six months later.** I urged the owner to use **smooth high-quality Japanese YKK zippers** instead of rough, sharp-edged teeth. Sharp zipper teeth look smart on a showroom shelf, right up until a shopper reaches inside and scratches her knuckles, or the back pocket rubs against her wool winter coat all season.
 
 Another hard lesson gave us a rule we follow on every single project: **never trust a dye colour through a screen.** Because getting a physical tan reference into the tannery dragged until August, dyeing was delayed by months. Today, we guide you upfront on what each dye batch requires and create a physical colour swatch for your approval before a single hide enters the drum.
 
@@ -191,7 +191,7 @@ I never promise that monsoon rain or air freight will never shift a date by a we
     titleEs: "Las muestras que nunca te enseño",
     subjectEs: "Las muestras que nunca te enseño",
     previewTextEs:
-      "Por qué reviso cada prototipo en mano, señalo pequeños ajustes que ni habías visto y elijo cremalleras YKK de plástico.",
+      "Por qué reviso cada prototipo en mano, señalo pequeños ajustes que ni habías visto y elijo cremalleras japonesas YKK de alta calidad.",
     introEs: `Cada vez que una unidad de producción en la India termina un prototipo para uno de nuestros clientes, lo reviso primero con mis propias manos. Si la caída del asa tira mal, el forro se engancha o la silueta pesa más de la cuenta, el cliente ni pierde tiempo en verlo. Vuelve directo a corregirse.
 
 E incluso cuando una muestra para valoración pasa nuestra primera revisión y al cliente le encanta en la videollamada, señalo yo misma cualquier pequeño ajuste que se le haya escapado.`,
@@ -199,7 +199,7 @@ E incluso cuando una muestra para valoración pasa nuestra primera revisión y a
 
 Aprobar una muestra de verdad casi nunca consiste en copiar un dibujo a ciegas. En una colección de mochilas de piel para una tienda de Donostia, el boceto inicial eran literalmente cuatro líneas. Suavizamos el rectángulo en una ligera pirámide para que apoye bien en la espalda, añadimos un asa superior, cambiamos el forro oscuro por algodón claro a rayas para ver las llaves dentro y montamos herrajes de latón envejecido.
 
-**Luego llegó la recomendación práctica que evita devoluciones seis meses después.** Le aconsejé montar **cremalleras japonesas YKK de plástico de alta calidad** en lugar de dientes metálicos. El metal queda precioso en el escaparate, hasta que una clienta mete la mano y se araña los nudillos o el bolsillo trasero le estropea el abrigo de lana en invierno.
+**Luego llegó la recomendación práctica que evita devoluciones seis meses después.** Le aconsejé montar **cremalleras japonesas YKK de alta calidad** con un cierre suave en lugar de dientes ásperos. Los dientes duros quedan bien en el escaparate, hasta que una clienta mete la mano y se araña los nudillos o el bolsillo trasero le estropea el abrigo de lana en invierno.
 
 Otro tropiezo nos dejó una norma fija para cualquier pedido de producción: **nunca igualar un color a través de una pantalla.** Como no pudimos cerrar una referencia física del tono tan exacto hasta agosto, el teñido se retrasó meses. Hoy te indicamos desde el principio qué hace falta para cada partida y preparamos una muestra física de color para tu aprobación antes de teñir una sola piel.
 

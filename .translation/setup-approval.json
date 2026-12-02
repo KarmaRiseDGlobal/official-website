@@ -1,13 +1,13 @@
 {
   "status": "approved",
-  "approved_by": "Project owner (KarmaRise D Global) via 2026-11-24 AlmaRise D Brand directive",
-  "approved_at": "2026-11-24T15:00:00Z",
+  "approved_by": "Alma (live manufacturing review)",
+  "approved_at": "2026-11-28T20:54:00+05:30",
   "context_sha256": {
-    "project-brief.md": "69e2ed2392e107e7a2e6b70460b1f517c568be36cdef8dc831b869f2f78cad17",
-    "locales.yaml": "026235a8feb7a79bb0afdfe21f431ff3958a69c2d1312f922d8b2d905df200e5",
-    "glossary.csv": "95a95481f93e669a8404a7f166d15492b2fbda918c44963af4bcf5e3389c43db",
-    "style-guide.md": "657e9ee548dd2d6b04ceec913d47eed9b463f226cbb42e8c7f68d0b8da73ba37",
-    "protected-terms.txt": "085944a1c7faa95ba935e073a3138bdc0ae86bacefa21810760e3b33f450f027"
+    "project-brief.md": "d3daab9616e78dac73a7fc4148e41946cb06823e4a39e243bdcfa7a0ad313a8b",
+    "locales.yaml": "3b964c086743c61cee5c95efd5b919aad18904c423cba247c3e39a3d0ad0e565",
+    "glossary.csv": "adf104072dcf847ccf2777a90c9bc9bd0747dc5270b4ea07b297c75664803416",
+    "style-guide.md": "c65a817a9bbe31a5014f40976fe76b0f1c40cae0f995e586fda22ce12a4cfe4d",
+    "protected-terms.txt": "3b5a3febebe16a96f09ab8dbab335a01746b4d996387e44bcc891290389d280b"
   },
   "approved_empty": []
 }

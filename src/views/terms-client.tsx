@@ -347,7 +347,7 @@ export function TermsPageClient({
                 </h2>
                 <p className="max-w-[65ch] text-[var(--color-ink-2)]">
                   {isEs
-                    ? "Las descripciones de los Programas de producción, las cuatro categorías de producto (bolsos y artículos de piel, ropa y prendas, complementos textiles y decoración textil del hogar), los controles de calidad y las seis etapas del proceso publicadas en este sitio web tienen carácter orientativo y no constituyen una oferta vinculante ni un contrato de suministro:"
+                    ? "Las descripciones de los Programas de producción, las cuatro categorías de producto (bolsos y artículos de piel, prendas y artículos de moda, complementos textiles y decoración textil del hogar), los controles de calidad y las seis etapas del proceso publicadas en este sitio web tienen carácter orientativo y no constituyen una oferta vinculante ni un contrato de suministro:"
                     : "Descriptions of Manufacturing Programmes, our four product categories (leather goods, clothing, textile accessories, and textile home decor), quality checks, and the six programme stages published on this website serve as general commercial orientation and do not constitute a legally binding offer or supply contract:"}
                 </p>
                 <ol className="m-0 grid max-w-[65ch] list-none gap-2.5 p-0 text-[length:var(--text-sm)] text-[var(--color-ink-2)] sm:grid-cols-2">

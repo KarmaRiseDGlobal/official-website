@@ -37,7 +37,7 @@ const ENQUIRY_CATEGORIES: readonly CategoryOption[] = [
     slug: "garments",
     chipLabel: {
       en: "Clothing",
-      es: "Ropa y prendas",
+      es: "Prendas y artículos de moda",
     },
     ctaLabel: {
       en: "Start clothing brief",

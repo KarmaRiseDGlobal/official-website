@@ -149,7 +149,7 @@ export const MENU_SHOWCASE_CARDS: readonly MenuShowcaseCard[] = [
     href: "/product-brief?product=garments",
     title: {
       en: "Clothing",
-      es: "Ropa y prendas",
+      es: "Prendas y artículos de moda",
     },
     pillLabel: {
       en: "Start brief",

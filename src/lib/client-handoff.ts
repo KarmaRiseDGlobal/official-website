@@ -73,7 +73,7 @@ export const PRODUCT_CATEGORY_LABELS: Record<
   },
   garments: {
     en: "Clothing",
-    es: "Ropa y prendas",
+    es: "Prendas y artículos de moda",
   },
   "textile-accessories": {
     en: "Textile accessories",
