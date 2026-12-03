@@ -423,8 +423,6 @@ export function StoriesBrowser({ stories, lang }: StoriesBrowserProps) {
     };
   }, []);
 
-  const rssHref = isEs ? "/es/stories/rss.xml" : "/stories/rss.xml";
-
   return (
     <div className="relative bg-[var(--color-paper)]">
       <StoriesScrollChoreography />
@@ -885,12 +883,6 @@ export function StoriesBrowser({ stories, lang }: StoriesBrowserProps) {
                 </span>
                 <ArrowIcon />
               </Link>
-              <a
-                className="inline-flex min-h-[var(--tap-min)] items-center font-medium text-[var(--color-muted)] underline decoration-[var(--color-rule-2)] underline-offset-4 transition-colors hover:text-[var(--color-forest-deep)]"
-                href={rssHref}
-              >
-                {isEs ? "Canal RSS" : "RSS feed"}
-              </a>
             </div>
           </div>
 
