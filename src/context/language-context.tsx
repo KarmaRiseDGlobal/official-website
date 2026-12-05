@@ -150,6 +150,7 @@ export function LanguageProvider({
     (next: SiteLanguage) => {
       try {
         window.localStorage.setItem(STORAGE_KEY, next);
+        document.cookie = `site_lang=${next}; Path=/; Max-Age=31536000; SameSite=Lax`;
         window.dispatchEvent(new Event(CHANGE_EVENT));
       } catch {
         // Ignore storage errors in restricted environments

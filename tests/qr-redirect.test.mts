@@ -7,7 +7,8 @@ const hooksModule = (await import(hooksModuleUrl)) as {
 };
 hooksModule.registerTestModuleHooks();
 
-const { resolveQrLanguage } = await import("@/lib/qr-redirect");
+const { evaluateRootLanguageRedirect, resolveQrLanguage } =
+  await import("@/lib/qr-redirect");
 const { GET: cardGet, HEAD: cardHead } = await import("@/app/c/route");
 const { GET: sampleGet } = await import("@/app/s/route");
 
@@ -93,7 +94,7 @@ test("/c redirects with 302, no-store, Vary, and campaign UTMs", () => {
   );
 });
 
-test("/s redirects sample box scans to how-we-work in device language", () => {
+test("/s redirects sample box scans to the home page in device language", () => {
   const esRes = sampleGet(
     new Request("https://karmarisedglobal.com/s", {
       headers: { "accept-language": "es-ES" },
@@ -102,7 +103,7 @@ test("/s redirects sample box scans to how-we-work in device language", () => {
   assert.equal(esRes.status, 302);
   assert.equal(
     esRes.headers.get("location"),
-    "https://karmarisedglobal.com/es/how-we-work?utm_source=qr&utm_medium=print&utm_campaign=sample-box",
+    "https://karmarisedglobal.com/es?utm_source=qr&utm_medium=print&utm_campaign=sample-box",
   );
 
   const enRes = sampleGet(
@@ -113,6 +114,78 @@ test("/s redirects sample box scans to how-we-work in device language", () => {
   assert.equal(enRes.status, 302);
   assert.equal(
     enRes.headers.get("location"),
-    "https://karmarisedglobal.com/how-we-work?utm_source=qr&utm_medium=print&utm_campaign=sample-box",
+    "https://karmarisedglobal.com/?utm_source=qr&utm_medium=print&utm_campaign=sample-box",
+  );
+});
+
+test("root auto-routing sends Spanish visitors to /es while protecting bots and manual switches", () => {
+  assert.deepEqual(
+    evaluateRootLanguageRedirect(
+      new Request("https://karmarisedglobal.com/?ref=insta", {
+        headers: {
+          "accept-language": "es-ES,es;q=0.9",
+          "user-agent":
+            "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)",
+        },
+      }),
+    ),
+    {
+      action: "redirect",
+      location: "https://karmarisedglobal.com/es?ref=insta",
+    },
+  );
+
+  assert.deepEqual(
+    evaluateRootLanguageRedirect(
+      new Request("https://karmarisedglobal.com/", {
+        headers: {
+          "accept-language": "en-GB,en;q=0.9",
+          "user-agent": "Mozilla/5.0",
+        },
+      }),
+    ),
+    { action: "next", persistEnglishCookie: false },
+  );
+
+  // Search crawlers stay on / for clean hreflang indexing
+  assert.deepEqual(
+    evaluateRootLanguageRedirect(
+      new Request("https://karmarisedglobal.com/", {
+        headers: {
+          "accept-language": "es-ES",
+          "user-agent":
+            "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+        },
+      }),
+    ),
+    { action: "next", persistEnglishCookie: false },
+  );
+
+  // Manual English cookie prevents redirect loop
+  assert.deepEqual(
+    evaluateRootLanguageRedirect(
+      new Request("https://karmarisedglobal.com/", {
+        headers: {
+          "accept-language": "es-ES",
+          cookie: "site_lang=en",
+          "user-agent": "Mozilla/5.0",
+        },
+      }),
+    ),
+    { action: "next", persistEnglishCookie: false },
+  );
+
+  // Clicking English from /es stays on / and persists English preference
+  assert.deepEqual(
+    evaluateRootLanguageRedirect(
+      new Request("https://karmarisedglobal.com/", {
+        headers: {
+          "accept-language": "es-ES",
+          referer: "https://karmarisedglobal.com/es",
+          "user-agent": "Mozilla/5.0",
+        },
+      }),
+    ),
+    { action: "next", persistEnglishCookie: true },
   );
 });

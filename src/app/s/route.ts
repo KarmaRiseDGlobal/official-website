@@ -6,8 +6,8 @@ import {
 const SAMPLE_BOX_QR: QrRedirectConfig = {
   campaign: "sample-box",
   destinations: {
-    en: "/how-we-work",
-    es: "/es/how-we-work",
+    en: "/",
+    es: "/es",
   },
 };
 

@@ -2,6 +2,109 @@ import { siteUrl, type SiteLanguage } from "@/lib/urls";
 
 const SPAIN_REGIONAL_LANGUAGES = new Set(["ca", "eu", "gl"]);
 
+export const LANGUAGE_PREFERENCE_COOKIE = "site_lang";
+
+const BOT_USER_AGENT_PATTERN =
+  /bot\b|crawler|spider|slurp|externalhit|externalagent|yandex|whatsapp|preview|lighthouse|pagespeed|headlesschrome/i;
+
+export type RootAutoRouteDecision =
+  | { readonly action: "redirect"; readonly location: string }
+  | { readonly action: "next"; readonly persistEnglishCookie: boolean };
+
+function readCookieValue(
+  cookieHeader: string,
+  cookieName: string,
+): string | null {
+  if (!cookieHeader) {
+    return null;
+  }
+
+  const parts = cookieHeader.split(";");
+  const prefix = `${cookieName}=`;
+
+  for (const part of parts) {
+    const trimmed = part.trim();
+    if (trimmed.startsWith(prefix)) {
+      return trimmed.slice(prefix.length).trim().toLowerCase();
+    }
+  }
+
+  return null;
+}
+
+function isSameOriginSpanishReferer(
+  requestUrl: string,
+  referer: string,
+): boolean {
+  if (!referer) {
+    return false;
+  }
+
+  try {
+    const current = new URL(requestUrl);
+    const ref = new URL(referer);
+    return (
+      ref.origin === current.origin &&
+      (ref.pathname === "/es" || ref.pathname.startsWith("/es/"))
+    );
+  } catch {
+    return false;
+  }
+}
+
+export function evaluateRootLanguageRedirect(
+  request: Request,
+): RootAutoRouteDecision {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return { action: "next", persistEnglishCookie: false };
+  }
+
+  const reqHeaders = request.headers;
+
+  // Never hijack Next.js internal RSC / prefetch fetches.
+  if (
+    reqHeaders.has("rsc") ||
+    reqHeaders.has("next-router-prefetch") ||
+    reqHeaders.get("purpose")?.toLowerCase() === "prefetch"
+  ) {
+    return { action: "next", persistEnglishCookie: false };
+  }
+
+  // Keep "/" crawlable in English for search engines and social preview bots.
+  const userAgent = reqHeaders.get("user-agent") ?? "";
+  if (BOT_USER_AGENT_PATTERN.test(userAgent)) {
+    return { action: "next", persistEnglishCookie: false };
+  }
+
+  const savedPreference = readCookieValue(
+    reqHeaders.get("cookie") ?? "",
+    LANGUAGE_PREFERENCE_COOKIE,
+  );
+  if (savedPreference === "en") {
+    return { action: "next", persistEnglishCookie: false };
+  }
+
+  // Navigating from /es back to / explicitly opts into English.
+  if (
+    isSameOriginSpanishReferer(request.url, reqHeaders.get("referer") ?? "")
+  ) {
+    return { action: "next", persistEnglishCookie: true };
+  }
+
+  const shouldRedirectToSpanish =
+    savedPreference === "es" || resolveQrLanguage(reqHeaders) === "es";
+
+  if (!shouldRedirectToSpanish) {
+    return { action: "next", persistEnglishCookie: false };
+  }
+
+  const currentUrl = new URL(request.url);
+  const destination = new URL("/es", resolveOrigin(request.url));
+  destination.search = currentUrl.search;
+
+  return { action: "redirect", location: destination.toString() };
+}
+
 export interface QrRedirectConfig {
   readonly campaign: string;
   readonly destinations: Record<SiteLanguage, string>;
